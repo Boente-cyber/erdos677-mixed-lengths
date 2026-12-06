@@ -1,0 +1,22 @@
+(3,2) 1: modelo True torsion True gens(en curva, r=1, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['37a1'] vs 37a1 True rango True
+(3,2) 2: modelo True torsion True gens(en curva, r=1, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['88a1'] vs 88a1 True rango True
+(4,2) 2: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['1088j2'] vs 1088j2 True rango True
+(4,2) 6: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['6336v2'] vs 6336v2 True rango True
+(4,3) 2, 1: modelo True torsion True gens(en curva, r=1, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['88a1'] vs 88a1 True rango True
+(4,3) 2, 2: modelo True torsion True gens(en curva, r=1, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['92b1'] vs 92b1 True rango True
+(4,3) 6, 1: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['8424b1'] vs 8424b1 True rango True
+(4,3) 6, 2: modelo True torsion True gens(en curva, r=1, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['324c1'] vs 324c1 True rango True
+(6,2) 12: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,2) 24: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['2439a1'] vs 2439a1 True rango True
+(6,2) 60: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,2) 120: modelo True torsion True gens(en curva, r=3, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,4) 12, 2: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['2439a1'] vs 2439a1 True rango True
+(6,4) 12, 6: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['709a1'] vs 709a1 True rango True
+(6,4) 24, 2: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['3384c1'] vs 3384c1 True rango True
+(6,4) 24, 6: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta ['1576a1'] vs 1576a1 True rango True
+(6,4) 60, 2: modelo True torsion True gens(en curva, r=3, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,4) 60, 6: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,4) 120, 2: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+(6,4) 120, 6: modelo True torsion True gens(en curva, r=2, sat=1) True JSON True x True | T1: minimal True N True etiqueta [] vs None True rango True
+modelos distintos: 19  clases (minimal model): 17
+TODO OK

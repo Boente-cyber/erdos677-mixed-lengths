@@ -1,0 +1,10 @@
+fin k=4 l=3 n en [1500000001,3000000000] hits=0
+SOL M(1,6)=M(19,2)=420
+fin k=6 l=2 n en [0,3000000] hits=1
+(no disjunta) M(0,6)=M(1,4)=60
+(no disjunta) M(0,6)=M(2,4)=60
+(no disjunta) M(1,6)=M(3,4)=420
+(no disjunta) M(2,6)=M(4,4)=840
+(no disjunta) M(3,6)=M(6,4)=2520
+(no disjunta) M(4,6)=M(6,4)=2520
+fin k=6 l=4 n en [0,2900000] hits=6

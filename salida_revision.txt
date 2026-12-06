@@ -1,0 +1,184 @@
+c0 = j(i sqrt3/2) - 1/q0 = 2078.813128 (independiente, elliptic_j de Sage) < 2079: True
+
+=== (3,2) D=1  [a2,a4,a6]=[12,32,16]
+  A. base de la cota == base de la reduccion: True  [(0, -4)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.203421 (lambda_min numerico 0.204445); rho=1.56e-06; Sage en caja: True
+  C. omega=1.496729, |w1|=1.225695, tau=1.2211273607646274j, Im tau=1.2211 <= Y=1.3577: True; max_i |u_i|/omega=0.3789; tercer termino real max=11.509 <= Theta=91.126: True
+  D/E. X1=121; 3 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=7: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=11.614, h(1:g2:g3:j)=11.614, h(1:g2:g3)+h(j)=15.772; d (enunciado) = 27; d (h_sum, U+5, hD<=3hhat) = 27; d (idem con C de Stroeker-Tzanakis 94, 10^44.2 vs 10^41.6) = 28; C puede multiplicarse por 10^546 y aun d<=300
+  G. reduccion: c2_Sage=0.204446 vs lambda* certificado 0.203421 (c2 >= lambda*: True); c5_Sage=4.8120e+02 vs sqrt2 e^(U/2)=6.1390e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^22
+
+=== (3,2) D=2  [a2,a4,a6]=[6,8,4]
+  A. base de la cota == base de la reduccion: True  [(0, -2)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.040061 (lambda_min numerico 0.040264); rho=1.44e-06; Sage en caja: True
+  C. omega=4.252530, |w1|=1.655424, tau=(0.5+1.2844233332735286j), Im tau=1.2844 <= Y=1.3420: True; max_i |u_i|/omega=0.1806; tercer termino real max=48.422 <= Theta=89.283: True
+  D/E. X1=37; 7 puntos enteros en E^0; max N con xi<=X1: 6 <= N_small=15: True; max N total: 11; max |u|/(sqrt2 xi^-1/2) en xi>X1: 7.048e-01
+  F. h=10.227, h(1:g2:g3:j)=10.227, h(1:g2:g3)+h(j)=13.000; d (enunciado) = 27; d (h_sum, U+5, hD<=3hhat) = 27; d (idem con C de Stroeker-Tzanakis 94, 10^44.2 vs 10^41.6) = 28; C puede multiplicarse por 10^546 y aun d<=300
+  G. reduccion: c2_Sage=0.040264 vs lambda* certificado 0.040061 (c2 >= lambda*: True); c5_Sage=3.1039e+02 vs sqrt2 e^(U/2)=3.0695e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^22
+
+=== (4,2) D=2  [a2,a4,a6]=[40,-512,-20480]
+  A. base de la cota == base de la reduccion: True  [(96, -1088), (32, 192)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.424860 (lambda_min numerico 0.426999); rho=4.66e-06; Sage en caja: True
+  C. omega=0.429860, |w1|=0.429860, tau=1.2405794514393857j, Im tau=1.2406 <= Y=1.3659: True; max_i |u_i|/omega=0.2246; tercer termino real max=7.597 <= Theta=92.098: True
+  D/E. X1=42065; 10 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=7: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=13.777, h(1:g2:g3:j)=19.444, h(1:g2:g3)+h(j)=27.532; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.427000 vs lambda* certificado 0.424860 (c2 >= lambda*: True); c5_Sage=2.2911e+03 vs sqrt2 e^(U/2)=3.1865e+02 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (4,2) D=6  [a2,a4,a6]=[120,4608,552960]
+  A. base de la cota == base de la reduccion: True  [(96, -1728), (-96, -576)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.594278 (lambda_min numerico 0.597269); rho=4.27e-06; Sage en caja: True
+  C. omega=0.474183, |w1|=0.272057, tau=(0.5+0.8714780089959652j), Im tau=0.8715 <= Y=1.2159: True; max_i |u_i|/omega=0.4210; tercer termino real max=32.854 <= Theta=75.239: True
+  D/E. X1=1115377; 16 puntos enteros en E^0; max N con xi<=X1: 2 <= N_small=6: True; max N total: 2; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=14.502, h(1:g2:g3:j)=21.495, h(1:g2:g3)+h(j)=21.495; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 42; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 47; C puede multiplicarse por 10^515 y aun d<=300
+  G. reduccion: c2_Sage=0.597270 vs lambda* certificado 0.594278 (c2 >= lambda*: True); c5_Sage=4.6378e+03 vs sqrt2 e^(U/2)=5.4415e+02 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (4,3) D=2,D'=1  [a2,a4,a6]=[6,8,4]
+  A. base de la cota == base de la reduccion: True  [(0, -2)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.040061 (lambda_min numerico 0.040264); rho=1.44e-06; Sage en caja: True
+  C. omega=4.252530, |w1|=1.655424, tau=(0.5+1.2844233332735286j), Im tau=1.2844 <= Y=1.3420: True; max_i |u_i|/omega=0.1806; tercer termino real max=48.422 <= Theta=89.283: True
+  D/E. X1=37; 7 puntos enteros en E^0; max N con xi<=X1: 6 <= N_small=15: True; max N total: 11; max |u|/(sqrt2 xi^-1/2) en xi>X1: 7.048e-01
+  F. h=10.227, h(1:g2:g3:j)=10.227, h(1:g2:g3)+h(j)=13.000; d (enunciado) = 27; d (h_sum, U+5, hD<=3hhat) = 27; d (idem con C de Stroeker-Tzanakis 94, 10^44.2 vs 10^41.6) = 28; C puede multiplicarse por 10^546 y aun d<=300
+  G. reduccion: c2_Sage=0.040264 vs lambda* certificado 0.040061 (c2 >= lambda*: True); c5_Sage=3.1039e+02 vs sqrt2 e^(U/2)=3.0695e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^22
+
+=== (4,3) D=2,D'=2  [a2,a4,a6]=[3,2,1]
+  A. base de la cota == base de la reduccion: True  [(0, 1)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.049557 (lambda_min numerico 0.049808); rho=1.31e-06; Sage en caja: True
+  C. omega=4.707088, |w1|=2.196583, tau=(0.5+1.071456815841479j), Im tau=1.0715 <= Y=1.2374: True; max_i |u_i|/omega=-0.2191; tercer termino real max=40.393 <= Theta=77.533: True
+  D/E. X1=13; 6 puntos enteros en E^0; max N con xi<=X1: 5 <= N_small=12: True; max N total: 9; max |u|/(sqrt2 xi^-1/2) en xi>X1: 7.008e-01
+  F. h=8.841, h(1:g2:g3:j)=8.841, h(1:g2:g3)+h(j)=10.227; d (enunciado) = 27; d (h_sum, U+5, hD<=3hhat) = 27; d (idem con C de Stroeker-Tzanakis 94, 10^44.2 vs 10^41.6) = 28; C puede multiplicarse por 10^546 y aun d<=300
+  G. reduccion: c2_Sage=0.049808 vs lambda* certificado 0.049557 (c2 >= lambda*: True); c5_Sage=1.3833e+02 vs sqrt2 e^(U/2)=1.5347e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^22
+
+=== (4,3) D=6,D'=1  [a2,a4,a6]=[18,72,36]
+  A. base de la cota == base de la reduccion: True  [(0, -6), (4, -26)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.421101 (lambda_min numerico 0.423221); rho=4.00e-06; Sage en caja: True
+  C. omega=1.151689, |w1|=1.020154, tau=1.1289365528407136j, Im tau=1.1289 <= Y=1.3280: True; max_i |u_i|/omega=0.4108; tercer termino real max=10.640 <= Theta=87.656: True
+  D/E. X1=253; 7 puntos enteros en E^0; max N con xi<=X1: 2 <= N_small=5: True; max N total: 2; max |u|/(sqrt2 xi^-1/2) en xi>X1: 7.061e-01
+  F. h=10.227, h(1:g2:g3:j)=10.227, h(1:g2:g3)+h(j)=15.197; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 42; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 47; C puede multiplicarse por 10^515 y aun d<=300
+  G. reduccion: c2_Sage=0.423222 vs lambda* certificado 0.421101 (c2 >= lambda*: True); c5_Sage=7.1291e+02 vs sqrt2 e^(U/2)=9.2085e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (4,3) D=6,D'=2  [a2,a4,a6]=[9,18,9]
+  A. base de la cota == base de la reduccion: True  [(12, -57)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 1.542744 (lambda_min numerico 1.550498); rho=1.44e-06; Sage en caja: True
+  C. omega=1.931561, |w1|=1.391493, tau=1.388120761131246j, Im tau=1.3881 <= Y=1.4489: True; max_i |u_i|/omega=0.1342; tercer termino real max=13.083 <= Theta=102.274: True
+  D/E. X1=73; 3 puntos enteros en E^0; max N con xi<=X1: 1 <= N_small=2: True; max N total: 1; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=8.841, h(1:g2:g3:j)=8.841, h(1:g2:g3)+h(j)=12.425; d (enunciado) = 26; d (h_sum, U+5, hD<=3hhat) = 26; d (idem con C de Stroeker-Tzanakis 94, 10^44.2 vs 10^41.6) = 28; C puede multiplicarse por 10^547 y aun d<=300
+  G. reduccion: c2_Sage=1.550498 vs lambda* certificado 1.542744 (c2 >= lambda*: True); c5_Sage=3.7060e+02 vs sqrt2 e^(U/2)=4.6042e+01 (c5_Sage >= nuestra: True); cota inicial de Sage 10^22
+
+=== (6,2) D=12  [a2,a4,a6]=[480,55296,331776]
+  A. base de la cota == base de la reduccion: True  [(0, -576), (144, -4608)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.815352 (lambda_min numerico 0.819454); rho=5.42e-06; Sage en caja: True
+  C. omega=0.209820, |w1|=0.209820, tau=1.07450473471111j, Im tau=1.0745 <= Y=1.3176: True; max_i |u_i|/omega=0.4465; tercer termino real max=8.771 <= Theta=86.456: True
+  D/E. X1=775105; 7 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=5: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=15.542, h(1:g2:g3:j)=22.087, h(1:g2:g3)+h(j)=29.615; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.819455 vs lambda* certificado 0.815352 (c2 >= lambda*: True); c5_Sage=1.7991e+04 vs sqrt2 e^(U/2)=2.3509e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,2) D=24  [a2,a4,a6]=[960,221184,5308416]
+  A. base de la cota == base de la reduccion: True  [(0, -2304), (576, -25344)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.552304 (lambda_min numerico 0.555085); rho=5.51e-06; Sage en caja: True
+  C. omega=0.153245, |w1|=0.152972, tau=1.0017822157097065j, Im tau=1.0018 <= Y=1.3122: True; max_i |u_i|/omega=0.4198; tercer termino real max=9.442 <= Theta=85.835: True
+  D/E. X1=11061121; 10 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=7: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=14.155, h(1:g2:g3:j)=19.449, h(1:g2:g3)+h(j)=26.904; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.555086 vs lambda* certificado 0.552304 (c2 >= lambda*: True); c5_Sage=3.6198e+04 vs sqrt2 e^(U/2)=4.7017e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,2) D=60  [a2,a4,a6]=[2400,1382400,207360000]
+  A. base de la cota == base de la reduccion: True  [(0, -14400), (3600, -288000)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.583983 (lambda_min numerico 0.586923); rho=5.43e-06; Sage en caja: True
+  C. omega=0.120052, |w1|=0.089269, tau=1.3448302298041743j, Im tau=1.3448 <= Y=1.4209: True; max_i |u_i|/omega=0.3222; tercer termino real max=12.675 <= Theta=98.775: True
+  D/E. X1=417489601; 14 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=8: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=20.034, h(1:g2:g3:j)=21.132, h(1:g2:g3)+h(j)=29.738; d (enunciado) = 43; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.586924 vs lambda* certificado 0.583983 (c2 >= lambda*: True); c5_Sage=9.4981e+04 vs sqrt2 e^(U/2)=1.1754e+04 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,2) D=120  [a2,a4,a6]=[4800,5529600,3317760000]
+  A. base de la cota == base de la reduccion: True  [(0, -57600), (-2880, 57600), (2880, -288000)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.419610 (lambda_min numerico 0.421728); rho=9.57e-06; Sage en caja: True
+  C. omega=0.128765, |w1|=0.058353, tau=(0.5+1.1033224655588045j), Im tau=1.1033 <= Y=1.2473: True; max_i |u_i|/omega=0.2024; tercer termino real max=41.594 <= Theta=78.605: True
+  D/E. X1=6646588801; 31 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=10: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=23.089, h(1:g2:g3:j)=31.128, h(1:g2:g3)+h(j)=37.244; d (enunciado) = 62; d (h_sum, U+5, hD<=3hhat) = 63; d (idem con C de Stroeker-Tzanakis 94, 10^127.7 vs 10^105.9) = 74; C puede multiplicarse por 10^474 y aun d<=300
+  G. reduccion: c2_Sage=0.421730 vs lambda* certificado 0.419610 (c2 >= lambda*: True); c5_Sage=2.2027e+05 vs sqrt2 e^(U/2)=2.3509e+04 (c5_Sage >= nuestra: True); cota inicial de Sage 10^58
+
+=== (6,4) D=12,D'=2  [a2,a4,a6]=[240,13824,82944]
+  A. base de la cota == base de la reduccion: True  [(0, -288), (144, -3168)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.552304 (lambda_min numerico 0.555085); rho=5.09e-06; Sage en caja: True
+  C. omega=0.306489, |w1|=0.305944, tau=1.0017822157097065j, Im tau=1.0018 <= Y=1.3122: True; max_i |u_i|/omega=0.4198; tercer termino real max=9.442 <= Theta=85.835: True
+  D/E. X1=194017; 9 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=6: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=14.155, h(1:g2:g3:j)=16.677, h(1:g2:g3)+h(j)=24.131; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.555086 vs lambda* certificado 0.552304 (c2 >= lambda*: True); c5_Sage=9.0494e+03 vs sqrt2 e^(U/2)=1.1754e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=12,D'=6  [a2,a4,a6]=[720,124416,746496]
+  A. base de la cota == base de la reduccion: True  [(0, -864), (144, -6048)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.777330 (lambda_min numerico 0.781242); rho=5.43e-06; Sage en caja: True
+  C. omega=0.169722, |w1|=0.169722, tau=1.1031722524149874j, Im tau=1.1032 <= Y=1.3224: True; max_i |u_i|/omega=0.4570; tercer termino real max=8.543 <= Theta=87.011: True
+  D/E. X1=1743265; 8 puntos enteros en E^0; max N con xi<=X1: 2 <= N_small=6: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 7.071e-01
+  F. h=15.584, h(1:g2:g3:j)=22.148, h(1:g2:g3)+h(j)=29.739; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.781242 vs lambda* certificado 0.777330 (c2 >= lambda*: True); c5_Sage=2.6941e+04 vs sqrt2 e^(U/2)=3.5263e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=24,D'=2  [a2,a4,a6]=[480,55296,1327104]
+  A. base de la cota == base de la reduccion: True  [(0, -1152), (-32, 128)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.268861 (lambda_min numerico 0.270217); rho=5.19e-06; Sage en caja: True
+  C. omega=0.239996, |w1|=0.204101, tau=1.1758695690695913j, Im tau=1.1759 <= Y=1.3412: True; max_i |u_i|/omega=0.3653; tercer termino real max=11.082 <= Theta=89.192: True
+  D/E. X1=2765761; 11 puntos enteros en E^0; max N con xi<=X1: 4 <= N_small=10: True; max N total: 4; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=14.804, h(1:g2:g3:j)=19.753, h(1:g2:g3)+h(j)=27.573; d (enunciado) = 43; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.270218 vs lambda* certificado 0.268861 (c2 >= lambda*: True); c5_Sage=1.8484e+04 vs sqrt2 e^(U/2)=2.3509e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=24,D'=6  [a2,a4,a6]=[1440,497664,11943936]
+  A. base de la cota == base de la reduccion: True  [(0, -3456), (288, 17280)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.547527 (lambda_min numerico 0.550284); rho=5.52e-06; Sage en caja: True
+  C. omega=0.122358, |w1|=0.122358, tau=1.0478292846143216j, Im tau=1.0478 <= Y=1.3144: True; max_i |u_i|/omega=0.4371; tercer termino real max=8.995 <= Theta=86.095: True
+  D/E. X1=24886081; 9 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=7: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=16.951, h(1:g2:g3:j)=22.234, h(1:g2:g3)+h(j)=29.720; d (enunciado) = 42; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.550285 vs lambda* certificado 0.547527 (c2 >= lambda*: True); c5_Sage=5.4070e+04 vs sqrt2 e^(U/2)=7.0526e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=60,D'=2  [a2,a4,a6]=[1200,345600,51840000]
+  A. base de la cota == base de la reduccion: True  [(0, -7200), (-720, 7200), (720, -36000)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.419611 (lambda_min numerico 0.421728); rho=8.89e-06; Sage en caja: True
+  C. omega=0.257529, |w1|=0.116706, tau=(0.5+1.1033224655588045j), Im tau=1.1033 <= Y=1.2473: True; max_i |u_i|/omega=0.2024; tercer termino real max=41.594 <= Theta=78.605: True
+  D/E. X1=104373601; 29 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=9: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=18.930, h(1:g2:g3:j)=26.969, h(1:g2:g3)+h(j)=33.085; d (enunciado) = 62; d (h_sum, U+5, hD<=3hhat) = 63; d (idem con C de Stroeker-Tzanakis 94, 10^127.7 vs 10^105.9) = 74; C puede multiplicarse por 10^474 y aun d<=300
+  G. reduccion: c2_Sage=0.421730 vs lambda* certificado 0.419611 (c2 >= lambda*: True); c5_Sage=5.5067e+04 vs sqrt2 e^(U/2)=5.8771e+03 (c5_Sage >= nuestra: True); cota inicial de Sage 10^58
+
+=== (6,4) D=60,D'=6  [a2,a4,a6]=[3600,3110400,466560000]
+  A. base de la cota == base de la reduccion: True  [(0, -21600), (3600, -324000)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.725556 (lambda_min numerico 0.729208); rho=5.92e-06; Sage en caja: True
+  C. omega=0.083959, |w1|=0.075801, tau=1.1076344426580582j, Im tau=1.1076 <= Y=1.3233: True; max_i |u_i|/omega=0.3853; tercer termino real max=10.439 <= Theta=87.113: True
+  D/E. X1=939348001; 8 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=7: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=20.449, h(1:g2:g3:j)=27.002, h(1:g2:g3)+h(j)=34.605; d (enunciado) = 43; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.729208 vs lambda* certificado 0.725556 (c2 >= lambda*: True); c5_Sage=1.3735e+05 vs sqrt2 e^(U/2)=1.7631e+04 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=120,D'=2  [a2,a4,a6]=[2400,1382400,829440000]
+  A. base de la cota == base de la reduccion: True  [(0, 28800), (-1440, -28800)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.455444 (lambda_min numerico 0.457739); rho=5.68e-06; Sage en caja: True
+  C. omega=0.149517, |w1|=0.075406, tau=(0.5+0.9914121811992747j), Im tau=0.9914 <= Y=1.2215: True; max_i |u_i|/omega=0.4107; tercer termino real max=37.375 <= Theta=75.831: True
+  D/E. X1=1661649601; 11 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=9: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=21.819, h(1:g2:g3:j)=30.280, h(1:g2:g3)+h(j)=34.588; d (enunciado) = 43; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.457740 vs lambda* certificado 0.455444 (c2 >= lambda*: True); c5_Sage=1.0168e+05 vs sqrt2 e^(U/2)=1.1754e+04 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+=== (6,4) D=120,D'=6  [a2,a4,a6]=[7200,12441600,7464960000]
+  A. base de la cota == base de la reduccion: True  [(-2880, 86400), (0, 86400)]
+  B. lambda* pesimista (n=12, Lc-20-h(j), Uc+5) = 0.455650 (lambda_min numerico 0.457946); rho=6.01e-06; Sage en caja: True
+  C. omega=0.129187, |w1|=0.049968, tau=(0.5+1.2926959229989712j), Im tau=1.2927 <= Y=1.3477: True; max_i |u_i|/omega=-0.1696; tercer termino real max=48.733 <= Theta=89.952: True
+  D/E. X1=14954817601; 15 puntos enteros en E^0; max N con xi<=X1: 3 <= N_small=9: True; max N total: 3; max |u|/(sqrt2 xi^-1/2) en xi>X1: 0.000e+00
+  F. h=23.768, h(1:g2:g3:j)=28.644, h(1:g2:g3)+h(j)=36.538; d (enunciado) = 43; d (h_sum, U+5, hD<=3hhat) = 43; d (idem con C de Stroeker-Tzanakis 94, 10^79.6 vs 10^69.8) = 48; C puede multiplicarse por 10^514 y aun d<=300
+  G. reduccion: c2_Sage=0.457946 vs lambda* certificado 0.455650 (c2 >= lambda*: True); c5_Sage=3.6660e+05 vs sqrt2 e^(U/2)=3.5263e+04 (c5_Sage >= nuestra: True); cota inicial de Sage 10^38
+
+RESUMEN: par D r lambda* d_enunciado d_pesimista d_ST94 margen_log10C maxN(xi<=X1) Nsmall base_igual c5Sage>=nuestra
+  (3,2) D=1 1 0.2034211062698763 27 27 28 546 3 7 True True
+  (3,2) D=2 1 0.04006079365715001 27 27 28 546 6 15 True True
+  (4,2) D=2 2 0.42485950647488885 42 43 48 514 3 7 True True
+  (4,2) D=6 2 0.5942779804297237 42 42 47 515 2 6 True True
+  (4,3) D=2,D'=1 1 0.04006079365715001 27 27 28 546 6 15 True True
+  (4,3) D=2,D'=2 1 0.04955732104442373 27 27 28 546 5 12 True True
+  (4,3) D=6,D'=1 2 0.4211012641338789 42 42 47 515 2 5 True True
+  (4,3) D=6,D'=2 1 1.5427437200796332 26 26 28 547 1 2 True True
+  (6,2) D=12 2 0.8153516120175146 42 43 48 514 3 5 True True
+  (6,2) D=24 2 0.552304005462756 42 43 48 514 3 7 True True
+  (6,2) D=60 2 0.583983383390318 43 43 48 514 3 8 True True
+  (6,2) D=120 3 0.4196101945970866 62 63 74 474 3 10 True True
+  (6,4) D=12,D'=2 2 0.5523043367926118 42 43 48 514 3 6 True True
+  (6,4) D=12,D'=6 2 0.7773304328966009 42 43 48 514 2 6 True True
+  (6,4) D=24,D'=2 2 0.2688608702378532 43 43 48 514 4 10 True True
+  (6,4) D=24,D'=6 2 0.5475272963418423 42 43 48 514 3 7 True True
+  (6,4) D=60,D'=2 3 0.41961073588299186 62 63 74 474 3 9 True True
+  (6,4) D=60,D'=6 2 0.7255559237477861 43 43 48 514 3 7 True True
+  (6,4) D=120,D'=2 2 0.45544415108903846 43 43 48 514 3 9 True True
+  (6,4) D=120,D'=6 2 0.4556501471930275 43 43 48 514 3 9 True True
+max d_enunciado=62, max d_pesimista=63, max d_ST94=74, min margen log10 C = 474

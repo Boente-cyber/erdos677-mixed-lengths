@@ -1,0 +1,8 @@
+D6=12 D3=1: minimal (0, 0, 0, -252, 1620) N=42264 rank=3 torsion=1
+D6=12 D3=2: minimal (0, 0, 1, -63, 344) N=86895 rank=3 torsion=1
+D6=24 D3=1: minimal (0, 0, 0, -63, 162) N=360 rank=1 torsion=4
+D6=24 D3=2: minimal (0, 0, 0, -252, 1620) N=42264 rank=3 torsion=1
+D6=60 D3=1: minimal (0, 0, 0, -6300, 234900) N=120893400 rank=4 torsion=1
+D6=60 D3=2: minimal (0, 0, 1, -1575, 20756) N=31571325 rank=4 torsion=1
+D6=120 D3=1: minimal (0, 0, 0, -1575, 52650) N=14621400 rank=4 torsion=1
+D6=120 D3=2: minimal (0, 0, 0, -6300, 234900) N=120893400 rank=4 torsion=1

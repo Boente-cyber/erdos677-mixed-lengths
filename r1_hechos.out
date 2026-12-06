@@ -1,0 +1,13 @@
+F1/F2: D_k | (k-1)!, periodo | lcm(1..k-1), comprobado en n<=20000 (directo, sin usar periodicidad)
+ k=2: F1 True  periodo|1: True  valores D_k=[1]  valores que no dividen lcm(1..k-1)=[]
+ k=3: F1 True  periodo|2: True  valores D_k=[1, 2]  valores que no dividen lcm(1..k-1)=[]
+ k=4: F1 True  periodo|6: True  valores D_k=[2, 6]  valores que no dividen lcm(1..k-1)=[]
+ k=5: F1 True  periodo|12: True  valores D_k=[2, 4, 6, 8, 12, 24]  valores que no dividen lcm(1..k-1)=[8, 24]
+ k=6: F1 True  periodo|60: True  valores D_k=[12, 24, 60, 120]  valores que no dividen lcm(1..k-1)=[24, 120]
+ k=7: F1 True  periodo|60: True  valores D_k=[12, 24, 36, 48, 60, 72, 120, 144, 180, 240, 360, 720]  valores que no dividen lcm(1..k-1)=[24, 36, 48, 72, 120, 144, 180, 240, 360, 720]
+ k=8: F1 True  periodo|420: True  valores D_k=[48, 144, 240, 336, 720, 1008, 1680, 5040]  valores que no dividen lcm(1..k-1)=[48, 144, 240, 336, 720, 1008, 1680, 5040]
+ k=9: F1 True  periodo|840: True  valores D_k=[144, 288, 576, 720, 1008, 1152, 1440, 2016, 2880, 4032, 5040, 5760, 8064, 10080, 20160, 40320]  valores que no dividen lcm(1..k-1)=[144, 288, 576, 720, 1008, 1152, 1440, 2016, 2880, 4032, 5040, 5760, 8064, 10080, 20160, 40320]
+ k=10: F1 True  periodo|2520: True  valores D_k=[1440, 2880, 4320, 5760, 8640, 10080, 12960, 17280, 20160, 25920, 30240, 40320, 51840, 60480, 90720, 120960, 181440, 362880]  valores que no dividen lcm(1..k-1)=[1440, 2880, 4320, 5760, 8640, 10080, 12960, 17280, 20160, 25920, 30240, 40320, 51840, 60480, 90720, 120960, 181440, 362880]
+P4=Z^2-1: True  4Z+5=(2a+3)^2: True
+P6=V(V+4)(V+6): True  4V+25=(2a+5)^2: True
+Teorema A, desigualdades violadas (m<60): 0

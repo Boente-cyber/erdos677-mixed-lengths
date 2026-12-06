@@ -1,0 +1,486 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\lcm}{lcm}
+\title{Equal least common multiples of blocks of consecutive integers of different lengths}
+\author{Pachi Boente}
+\date{Draft v3, 6 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $M(n,k)=\lcm(n+1,\dots,n+k)$. In connection with Problem~\#677 of the Erd\H{o}s problems collection, Erd\H{o}s asked how many solutions the equation $M(n,k)=M(m,l)$ has with $m\ge n+k$ and $l>1$, expecting very few and none when $l\ge k$. Only a handful of solutions with $k\neq l$ and disjoint blocks seem to be recorded. We show that for $l>k$ every solution satisfies $m^{l-k}<(l-1)!\,\lcm(1,\dots,k)/k!$ (so $m<\lcm(1,\dots,k)$ when $l=k+1$), and an exhaustive computation then gives no solution for $2\le k<l\le 19$. For $(k,l)\in\{(3,2),(4,2),(4,3),(6,2),(6,4)\}$ we reduce the equation to integral points on twenty Weierstrass equations ($17$ isomorphism classes of elliptic curves, of rank $1$ to $3$) and determine all solutions: they are
+$M(4,3)=M(13,2)=210$, $M(153,3)=M(1363,2)=1861860$, $M(3,4)=M(19,2)=420$, $M(8,4)=M(43,2)=1980$ and $M(1,6)=M(19,2)=420$.
+In particular there are none for $(4,3)$ and $(6,4)$. The integral points are determined by the elliptic logarithm method, with an explicit initial bound from David's theorem, a corrected lattice reduction and exact final enumeration, and all computations are reproducible with open software (SageMath/PARI); the data are listed in an appendix.
+\end{abstract}
+
+\section{Introduction}
+
+For integers $n\ge 0$ and $k\ge 1$ put
+\[
+M(n,k)=\lcm(n+1,n+2,\dots,n+k),\qquad P_k(n)=(n+1)(n+2)\cdots(n+k),\qquad D_k(n)=P_k(n)/M(n,k).
+\]
+In 1979 Erd\H{o}s \cite{erdos79} asked whether $M(n,k)\neq M(m,k)$ for all $m\ge n+k$, i.e.\ whether two disjoint blocks of the same length can have the same least common multiple; this is Problem~\#677 in Bloom's collection \cite{bloom} (see also Guy \cite[B35]{guy}). The equal-length question has recently been settled for $k\le 4$ by Danesh and Bianchetti \cite{db} (the case $k=4$ also follows from Ponnudurai \cite{ponnudurai}) and, in work not yet refereed, for $k=5,6$ by Julsgaard \cite{julsgaard}; it is open for $k\ge 7$.
+
+Erd\H{o}s also asked about blocks of different lengths: how many solutions does
+\begin{equation}\label{eq:main}
+M(n,k)=M(m,l),\qquad m\ge n+k,\ k,l\ge 2,\ k\ne l,
+\end{equation}
+have? He expected very few, and none when $l\ge k$ \cite{bloom}. The solutions known to us are
+\[
+M(4,3)=M(13,2)=210,\quad M(3,4)=M(19,2)=420
+\]
+(given by Erd\H{o}s) and
+\[
+M(8,4)=M(43,2)=1980,\quad M(153,3)=M(1363,2)=1861860
+\]
+(found by participants of the Erd\H{o}s problems forum), together with the ``padded'' family
+\[
+M(0,7)=M(1,6)=M(2,5)=M(19,2)=420,
+\]
+also noted on the forum: the blocks $\{1,\dots,7\}$, $\{2,\dots,7\}$, $\{3,\dots,7\}$ overlap one another, but each of them is disjoint from (and precedes) $\{20,21\}$, so each equality is a solution of \eqref{eq:main}. (Coincidences between overlapping blocks, such as $M(0,7)=M(3,4)$, are excluded by $m\ge n+k$.) We are not aware of any complete classification for a pair $(k,l)$ with $k\neq l$. The related equation $P_k(x)=P_l(y)$ for products (without lcm, hence without the defect factors $D$) goes back to Mordell \cite{mordell} and Macleod--Barrodale \cite{mb}, who settled the pairs $(k,l)=(2,4),(2,6),(2,8),(2,12),(3,6),(4,8),(5,10)$; their equations have multiplier $1$, while ours carry the ratios $D_k/D_l$, so the results do not overlap beyond Mordell's case $(3,2)$, $D=1$.
+
+\begin{theorem}\label{thm:A}
+Let $2\le k<l$ and $L_k=\lcm(1,\dots,k)$. If $M(n,k)=M(m,l)$ with $m\ge n+k$, then
+\[
+m^{\,l-k}<\frac{(l-1)!\,L_k}{k!};\qquad\text{in particular } m<L_k \text{ if } l=k+1.
+\]
+Consequently, for each such pair the equation has finitely many, effectively computable, solutions, and for $2\le k<l\le 19$ it has none.
+\end{theorem}
+
+\begin{theorem}\label{thm:B}
+For $(k,l)\in\{(3,2),(4,2),(4,3),(6,2),(6,4)\}$ the solutions of \eqref{eq:main} are exactly
+\[
+M(4,3)=M(13,2),\ \ M(153,3)=M(1363,2),\ \ M(3,4)=M(19,2),\ \ M(8,4)=M(43,2),\ \ M(1,6)=M(19,2).
+\]
+\end{theorem}
+
+\begin{corollary}
+Erd\H{o}s' expectation ``no solutions when $l\ge k$'' holds for all $2\le k<l\le 19$; combined with \cite{db} and \cite{julsgaard} it holds for all $2\le k\le l\le 6$.
+\end{corollary}
+
+\section{Two facts about the defect $D_k(n)$}
+
+\begin{lemma}\label{lem:F1}
+$D_k(n)$ divides $(k-1)!$. Equivalently $P_k(n)/(k-1)!$ divides $M(n,k)$.
+\end{lemma}
+\begin{proof}
+Put $a=n+1$. Partial fractions give
+\[
+\sum_{i=0}^{k-1}\frac{(-1)^i\binom{k-1}{i}}{a+i}=\frac{(k-1)!}{a(a+1)\cdots(a+k-1)}=\frac{(k-1)!}{P_k(n)}.
+\]
+Multiplying by $M(n,k)$, the left side becomes an integer, so $M(n,k)(k-1)!/P_k(n)\in\mathbb Z$. This is the classical observation of Farhi \cite{farhi} that $a\binom{a+k-1}{k-1}\mid\lcm(a,\dots,a+k-1)$.
+\end{proof}
+
+\begin{lemma}\label{lem:F2}
+For each prime $p$,
+$v_p(D_k(n))=\sum_{e\ge1}\bigl(\#\{1\le i\le k: p^e\mid n+i\}-\mathbf 1[\exists i:\ p^e\mid n+i]\bigr)$.
+Only terms with $p^e<k$ contribute, so $D_k(n)$ depends only on $n$ modulo $\lcm(1,\dots,k-1)$. In particular
+$D_3(n)\in\{1,2\}$, $D_4(n)\in\{2,6\}$, $D_6(n)\in\{12,24,60,120\}$.
+\end{lemma}
+\begin{proof}
+$v_p(P_k(n))=\sum_{e\ge1}\#\{i:p^e\mid n+i\}$ and $v_p(M(n,k))=\max_i v_p(n+i)=\sum_{e\ge1}\mathbf 1[\exists i: p^e\mid n+i]$. If $p^e\ge k$, at most one of $k$ consecutive integers is divisible by $p^e$, so the term vanishes; if $p^e<k$ the term depends only on $n \bmod p^e$, and $p^e\mid\lcm(1,\dots,k-1)$. The listed value sets are obtained by evaluating over one full period (script \texttt{genero1.py}; independently checked for $n<20000$).
+\end{proof}
+This periodicity is due to Hong and Yang \cite{hy} and Farhi and Kane \cite{fk}. Note that the \emph{values} of $D_k$ need not divide $\lcm(1,\dots,k-1)$ (e.g.\ $D_5$ takes the value $8$); only Lemma~\ref{lem:F1} bounds them.
+
+\begin{lemma}\label{lem:F3}
+$k!/L_k$ divides $D_k(n)$ for every $n\ge0$, with equality for $n=0$. In particular $M(n,k)\le P_k(n)\,L_k/k!$.
+\end{lemma}
+\begin{proof}
+Among $k$ consecutive integers at least $\lfloor k/p^e\rfloor$ are divisible by $p^e$. Hence the $e$-th term in Lemma~\ref{lem:F2} is at least $\lfloor k/p^e\rfloor-\mathbf 1[p^e\le k]$, and summing over $e$ gives $v_p(D_k(n))\ge v_p(k!)-v_p(L_k)$. For $n=0$, $P_k(0)=k!$ and $M(0,k)=L_k$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:A}}
+
+Assume $l>k$ and $M(n,k)=M(m,l)$ with $m\ge n+k$. Since $n+i\le n+k\le m$ for $1\le i\le k$,
+$P_k(n)\le m^k$, so Lemma~\ref{lem:F3} gives $M(n,k)\le m^kL_k/k!$. By Lemma~\ref{lem:F1}, $M(m,l)\ge P_l(m)/(l-1)!>m^l/(l-1)!$. Hence $m^{l-k}<(l-1)!L_k/k!$, and $n\le m-k$ is bounded as well. (With the trivial estimate $M(n,k)\le P_k(n)$ one only gets $m^{l-k}<(l-1)!$, which for $(k,l)=(10,11)$ means $m<3628800$ instead of $m<2520$.)
+
+For each pair $2\le k<l\le 19$ we run through all $m\ge k$ with $m^{l-k}k!<(l-1)!L_k$; for each $m$ we add $M(m-k,k)$ to a set, which then contains $M(n,k)$ for all $0\le n\le m-k$, and test whether $M(m,l)$ belongs to it. All arithmetic is exact. No solution occurs. The largest range is $m<L_{18}=12252240$ for $(k,l)=(18,19)$; in total $1874602$ values of $m$ (counted per pair) are examined for $l\le17$ and $24524770$ for $l\in\{18,19\}$ (\texttt{l\_mayor\_k\_v2.py}). The range $l\le 17$, including the number of examined values, was reproduced by an independent implementation, and the weaker bound of the first draft was checked up to $l\le 11$ by a third one. For $k=2$ there is also a one-line argument: $M(n,2)=(n+1)(n+2)<(m+1)(m+2)\le M(m,l)$. \qed
+
+\begin{remark}
+The bound cannot be made uniform by size alone: Cambie \cite{cambie} showed that $M(n,k)>C\,M(m,k+1)$ with $m>n+k$ happens for every $C$ and all large $k$ (Problem~\#678).
+\end{remark}
+
+\section{Proof of Theorem~\ref{thm:B}}
+
+Write $a=n+1$. We use the identities
+\[
+P_3(n)=a(a+1)(a+2),\qquad P_4(n)=Z^2-1,\ \ Z=a^2+3a+1,\ \ 4Z+5=(2a+3)^2,
+\]
+\[
+P_6(n)=V(V+4)(V+6),\ \ V=a^2+5a,\ \ 4V+25=(2a+5)^2,\qquad P_2(m)=\tfrac14(Y^2-1),\ \ Y=2m+3.
+\]
+By Lemma~\ref{lem:F2}, $M(n,k)=P_k(n)/D$ with $D$ in the finite set $\mathcal D_k$ of values of $D_k$. Every solution of \eqref{eq:main} therefore yields an integral point on one of the following curves (with $D\in\mathcal D_k$, $D'\in\mathcal D_l$ and $t=m+1$):
+\begin{align*}
+(3,2):&\quad Y^2=\tfrac4D\,a(a+1)(a+2)+1, && D\in\{1,2\};\\
+(4,2):&\quad (D\,sY)^2=D(4Z+5)(4Z^2-4+D),\ s=2a+3, && D\in\{2,6\};\\
+(4,3):&\quad Z^2=\tfrac{D}{D'}\,t(t+1)(t+2)+1, && D\in\{2,6\},\ D'\in\{1,2\};\\
+(6,2):&\quad (DY)^2=D\bigl(4V(V+4)(V+6)+D\bigr), && D\in\{12,24,60,120\};\\
+(6,4):&\quad (DZ)^2=D\bigl(D'\,V(V+4)(V+6)+D\bigr), && D\in\{12,24,60,120\},\ D'\in\{2,6\}.
+\end{align*}
+For $(4,2)$: the equation $(Z^2-1)/D=(Y^2-1)/4$ is $DY^2=4Z^2-4+D$; multiplying by $Ds^2=D(4Z+5)$ gives $(DsY)^2=D(4Z+5)(4Z^2-4+D)$. Each of the twenty equations has the form $y^2=Ax^3+Bx^2+Cx+E$ with integer coefficients, where $x\in\{a,Z,t,V\}$ and $y$ are integers. The substitution $(\xi,\eta)=(Ax,Ay)$ gives the integral Weierstrass model
+\[
+\eta^2=\xi^3+B\xi^2+AC\xi+A^2E
+\]
+and maps integral points to integral points; conversely an integral point $(\xi,\eta)$ comes from the original equation exactly when $\xi\equiv0\pmod A$. This yields $20$ equations, $19$ distinct models and $17$ isomorphism classes of elliptic curves (Table~\ref{tab:curves}).
+
+\emph{Mordell--Weil groups.} For each model the rank is certified by $2$-descent: mwrank reports a certain result (no contribution of the $2$-part of the Tate--Shafarevich group), PARI's \texttt{ellrank} gives equal lower and upper bounds and returns that many independent points, and the analytic rank and root number agree. The generators (Appendix~\ref{app}) were checked to generate a saturated subgroup at all primes (\texttt{saturation} with \texttt{max\_prime=-1}, index $1$), so together with the torsion they generate $E(\mathbb Q)$. No hypothesis such as GRH, BSD or finiteness of the Tate--Shafarevich group is used.
+
+\emph{Integral points.} We use the elliptic logarithm method \cite[\S8.7]{cohen} (after \cite{gpz,st,smart}). Integral points on the bounded real component are found by direct search over the interval it occupies. Every other integral point lies in $E^0(\mathbb R)$ and can be written $P=\sum n_iP_i+T$ in a basis of $E(\mathbb Q)\cap E^0(\mathbb R)$ (obtained from the generators of the appendix by a unimodular change, after doubling a generator on the bounded component if necessary), with $T$ torsion and $N=\max|n_i|$. Proposition~\ref{prop:N0} below, which uses only Silverman's bound for the difference of heights \cite{silverman90}, a certified lower bound $\lambda^*$ for the height pairing matrix and David's lower bound for linear forms in elliptic logarithms \cite{david}, shows that $|\psi(P)|\le\sqrt2\,e^{U_E/2}e^{-\lambda^*N^2/2}$ for $\xi(P)>X_1$, that $N\le N_{\mathrm{small}}$ if $\xi(P)\le X_1$, and that always $N<10^{62}$. No constant of SageMath's implementation is used.
+
+We do \emph{not} use SageMath's reduction step. Its implementation of the reduction lemma replaces the lower bound $d(L,0)^2\ge\min_i\|b_i^*\|^2$ by the larger quantity $\|b_1\|\min_i\|b_i^*\|$; when the lemma is not applicable it substitutes an arbitrary value instead of enlarging the lattice parameter (this happens in every iteration for our fifteen equations of rank $\ge2$); it assumes $|\psi(P_i)|\le\omega_1/2$; and it ignores torsion. We therefore redo the reduction: with $g$ the exponent of $E(\mathbb Q)_{\mathrm{tors}}$ we apply de Weger's lemma to $g\psi(P)=\sum (gn_i)\psi(P_i)+x_0\omega_1$, bound $|x_0|$ explicitly, compute $\min_i\|b_i^*\|^2$ by exact Gram--Schmidt over $\mathbb Q$, and multiply the lattice parameter by $10$ until the lemma applies. Starting from $N<10^{63}$ and using the constants $\lambda^*$ and $\sqrt2\,e^{U_E/2}$ of Proposition~\ref{prop:N0}, iteration gives final bounds $H$ between $3$ and $18$ (Appendix~\ref{app}); in every case $H\ge N_{\mathrm{small}}$, so points with small $\xi$ are covered as well. Finally all $\sum n_iP_i+T$ with $|n_i|\le H$ are enumerated in exact rational arithmetic. This yields exactly the integral points found by SageMath's \texttt{integral\_points} in all twenty cases (\texttt{reduccion\_lll\_corregida.py}). The elliptic logarithms $\psi(P_i)$ and the period $\omega_1$ enter this step as $3000$-bit floating point numbers, which is many hundreds of bits more than the lattice parameter requires.
+
+As a further check, starting the corrected reduction from $N\le10^{300}$ (with $20000$-bit arithmetic and the constants of SageMath) reaches the same final bounds up to one unit and no further integral point.
+
+\subsection*{An explicit initial bound}
+
+Fix one of the twenty models
+\(E\colon\eta^2=f(\xi)=\xi^3+a_2\xi^2+a_4\xi+a_6\) with \(a_i\in\mathbb Z\),
+let \(r\) be its rank, \(g\) the exponent of \(E(\mathbb Q)_{\mathrm{tors}}\),
+and let \(P_1,\dots,P_r\) be the basis of \(E(\mathbb Q)\cap E^0(\mathbb R)\)
+used in the reduction. The script \texttt{cota\_inicial\_david.py} checks in
+exact arithmetic that \(P_i\in E^0(\mathbb R)\) (by Sturm sequences), that each
+\(P_i\) is an explicit integer combination of the generators of the appendix
+plus a torsion point, and that the determinant of this combination, times
+\([E(\mathbb Q)_{\mathrm{tors}}:E(\mathbb Q)_{\mathrm{tors}}\cap E^0(\mathbb R)]\),
+equals \([E(\mathbb Q):E(\mathbb Q)\cap E^0(\mathbb R)]\). Hence every
+\(P\in E(\mathbb Q)\cap E^0(\mathbb R)\) can be written
+\(P=\sum_i n_iP_i+T\) with \(T\) a torsion point in \(E^0(\mathbb R)\); put
+\(N=\max_i|n_i|\).
+
+\emph{Heights.} For \(\xi\in\mathbb Q\) let \(h(\xi)\) be its logarithmic
+Weil height, and let \(\hat h(P)=\lim_{n\to\infty}4^{-n}h(\xi(2^nP))\). This is
+the normalisation of SageMath and PARI; it is twice the canonical height
+\(\hat h_{\mathrm{S}}\) of \cite{silverman90}. By
+\cite[Theorem~1.1, p.~725]{silverman90}, applied to the integral equation of
+\(E\),
+\begin{equation}\label{eq:silv}
+  L_E\le\hat h(P)-h(\xi(P))\le U_E\qquad(P\in E(\overline{\mathbb Q})),
+\end{equation}
+where \(U_E=2\mu(E)+2.14\), \(L_E=-h(j)/12-2\mu(E)-1.946\),
+\(\mu(E)=\frac1{12}h(\Delta)+\frac1{12}h_\infty(j)+\frac12h_\infty(b_2/12)
++\frac12\log2^*\), \(h_\infty(t)=\log\max\{1,|t|\}\), \(b_2=4a_2\), and
+\(2^*=2\) if \(b_2\ne0\), \(2^*=1\) otherwise. (We use Silverman's constant
+\(0.973\) in the lower bound; the correction to \(0.961\) used in
+\texttt{mwrank} and SageMath only improves it.) For \(Q=P_i\) and
+\(Q=P_i+P_j\) the script computes \(2^8Q\) exactly and encloses
+\(\hat h(Q)\) in the interval
+\(4^{-8}[h(\xi(2^8Q))+L_E,\;h(\xi(2^8Q))+U_E]\). This encloses the height
+pairing matrix \(M=(\langle P_i,P_j\rangle)\), normalised so that
+\(\hat h(\sum n_iP_i+T)=n^{\mathsf T}Mn\), in a box of Frobenius radius
+\(\rho<1.3\cdot10^{-3}\). With \(M_0\) the centre of the box, the script finds a
+rational \(\lambda_E\) such that \(M_0-(\lambda_E+\rho)I\) has positive leading
+principal minors (exact rational arithmetic). Then \(M-\lambda_EI\) is positive
+semidefinite, so
+\begin{equation}\label{eq:hlow}
+  \hat h(P)\ge\lambda_E\sum_in_i^2\ge\lambda_EN^2 .
+\end{equation}
+As a check, the matrix computed by SageMath at \(1000\) bits lies in the box,
+\(h(\xi(mP_1))/m^2\) approaches \(\hat h(P_1)\) for \(m=2^s\), and
+\(\hat h(3P_1)=9\hat h(P_1)\) to \(1000\) bits.
+
+\emph{The upper bound.} Put \(X_1=2(|a_2|+|a_4|+|a_6|)+1\). For \(t\ge X_1\)
+we have \(|a_2t^2+a_4t+a_6|\le(|a_2|+|a_4|+|a_6|)t^2\le t^3/2\), so
+\(f(t)\ge t^3/2>0\). In particular every root of \(f\) is smaller than \(X_1\).
+Put \(x=\xi+a_2/3\) and \(y=2\eta\). Then \(y^2=4x^3-g_2x-g_3\) with
+\(g_2=c_4/12\), \(g_3=c_6/216\), and \(dx/y=d\xi/(2\eta)\). Let \(\Lambda\) be
+the period lattice of this model, \(\wp\) its Weierstrass function and
+\(\omega>0\) the generator of \(\Lambda\cap\mathbb R\). The map
+\(u\mapsto(\wp(u),\wp'(u))\) is an isomorphism of groups
+\(\mathbb R/\omega\mathbb Z\to E^0(\mathbb R)\). For \(P\in E^0(\mathbb R)\)
+let \(u(P)\in(-\omega/2,\omega/2]\) be the corresponding representative. Since
+\(\wp\) decreases from \(+\infty\) to the largest root on \((0,\omega/2]\),
+\[
+  |u(P)|=\int_{x(P)}^{\infty}\frac{dx}{\sqrt{4x^3-g_2x-g_3}}
+        =\int_{\xi(P)}^{\infty}\frac{dt}{2\sqrt{f(t)}} .
+\]
+If \(\xi(P)>X_1\), then \(|u(P)|\le\int_{\xi(P)}^\infty dt/\sqrt{2t^3}
+=\sqrt2\,\xi(P)^{-1/2}\).
+
+Now let \(P=\sum n_iP_i+T\) be an integral point in \(E^0(\mathbb R)\) and put
+\(u_i=u(P_i)\). Since \(gT=0\),
+\begin{equation}\label{eq:linform}
+  g\,u(P)=\sum_{i=1}^r gn_i\,u_i+m_0\,\omega
+\end{equation}
+for some \(m_0\in\mathbb Z\), and \(|m_0|\le g(rN+1)/2\) because
+\(|u(P)|,|u_i|\le\omega/2\). Moreover \(gu(P)\ne0\), since
+\(0<|u(P)|\le\omega/2\).
+
+\emph{Small points.} If \(\xi(P)\le X_1\), then \(|\xi(P)|\le X_1\) because
+\(\xi(P)\) is at least the largest root of \(f\), and that root is at least
+\(-(1+\max_i|a_i|)\ge-X_1\). Hence \(h(\xi(P))\le\log X_1\), and
+\eqref{eq:silv} and \eqref{eq:hlow} give
+\(\lambda_EN^2\le\log X_1+U_E\). This yields the value \(N_{\mathrm{small}}\)
+of Table~\ref{tab:N0}.
+
+\emph{Large points.} If \(\xi(P)>X_1\), then \(\xi(P)\) is a positive
+integer and \(h(\xi(P))=\log\xi(P)\). By \eqref{eq:silv} and
+\eqref{eq:hlow}, \(\log\xi(P)\ge\lambda_EN^2-U_E\), so
+\begin{equation}\label{eq:upper}
+  \log|g\,u(P)|\le\log(\sqrt2\,g)-\tfrac12\log\xi(P)
+  \le\log(\sqrt2\,g)+\tfrac12U_E-\tfrac12\lambda_EN^2 .
+\end{equation}
+
+\emph{David's theorem.} We use David's lower bound
+\cite[Th\'eor\`eme~2.1]{david} in the form stated by Julsgaard
+\cite{julsgaard}, which we copy. Let \(h(\cdot)\) be the absolute logarithmic
+Weil height on projective space, and for a point \(\gamma\) on
+\(y^2=4x^3-g_2x-g_3\) let
+\(\hat h_{\mathrm{D}}(\gamma)=\lim_{n\to\infty}n^{-2}h(1:x(n\gamma):y(n\gamma))\).
+
+\begin{theorem}[{David \cite[Th\'eor\`eme~2.1]{david}}]\label{thm:david}
+Let \(K\subset\mathbb C\) be a number field of degree \(D\). For
+\(1\le i\le k\) let \(\mathcal E_i\colon y^2=4x^3-g_{2,i}x-g_{3,i}\) be
+elliptic curves over \(K\) with Weierstrass functions \(\wp_i\) and
+\(j\)-invariants \(j_i\). Choose period bases \((\omega_{1,i},\omega_{2,i})\)
+with \(\tau_i=\omega_{2,i}/\omega_{1,i}\) in the standard fundamental domain,
+and put \(h=\max_i\{1,h(1:g_{2,i}:g_{3,i}),h(j_i)\}\). Let
+\(u_1,\dots,u_k\in\mathbb C\) be such that
+\(\gamma_i=(1:\wp_i(u_i):\wp_i'(u_i))\in\mathcal E_i(K)\), or \(u_i\) is a
+pole of \(\wp_i\) and \(\gamma_i=(0:0:1)\). Let
+\(\mathcal L(z)=\beta_0z_0+\dots+\beta_kz_k\) have coefficients in \(K\), and
+put \(v=(1,u_1,\dots,u_k)\). Suppose that \(B,E,V_1,\dots,V_k\) are real
+numbers with
+\begin{align*}
+  &D\log B\ge\log V_1,\qquad V_1\ge\dots\ge V_k, &&(1)\\
+  &\log B\ge\max\{e\,h,\,h(\beta_i):0\le i\le k\}, &&(2)\\
+  &\log V_i\ge\max\Bigl\{\hat h_{\mathrm{D}}(\gamma_i),\,h,\,
+     \frac{3\pi|u_i|^2}{|\omega_{1,i}|^2D\,\operatorname{Im}\tau_i}\Bigr\}, &&(3)\\
+  &e\le E\le\min_{1\le i\le k}
+     \frac{e\,(D\log V_i)^{1/2}|\omega_{1,i}|\sqrt{\operatorname{Im}\tau_i}}
+     {\sqrt{3\pi}\,|u_i|}. &&(4)
+\end{align*}
+If \(\mathcal L(v)\ne0\), then
+\[
+  \log|\mathcal L(v)|>-C_kD^{2k+2}\bigl(\log B+\log(DE)\bigr)
+  (\log E)^{-2k-1}\bigl(\log\log B+h+\log(DE)\bigr)^{k+1}
+  \prod_{i=1}^k\log V_i ,
+\]
+where \(C_k=2.9\cdot10^{6k+6}\cdot4^{2k^2}(k+1)^{2k^2+9k+12.3}\).
+\end{theorem}
+
+\begin{proposition}\label{prop:N0}
+For each of the twenty models, every integral point
+\(P=\sum_in_iP_i+T\in E^0(\mathbb R)\) satisfies \(N<10^{d_E}\), with
+\(d_E\) as in Table~\ref{tab:N0}. In particular \(N<10^{62}\) in all cases.
+\end{proposition}
+
+\begin{proof}
+If \(\xi(P)\le X_1\), then \(N\le N_{\mathrm{small}}<10^{d_E}\). Assume
+\(\xi(P)>X_1\) and \(N\ge1\). We apply Theorem~\ref{thm:david} with
+\(K=\mathbb Q\), \(D=1\), \(k=r+1\), all \(\mathcal E_i\) equal to
+\(y^2=4x^3-g_2x-g_3\), the logarithms \(u_1,\dots,u_r\) of the basis and
+\(u_{r+1}=\omega\), and \(\beta_0=0\),
+\((\beta_1,\dots,\beta_{r+1})=(gn_1,\dots,gn_r,m_0)\). Then
+\(\gamma_i=(1:x(P_i):y(P_i))\) for \(i\le r\), \(\gamma_{r+1}=(0:0:1)\), and
+\(\mathcal L(v)=gu(P)\ne0\) by~\eqref{eq:linform}.
+
+\emph{The height \(h\).} The script computes \(h(1:g_2:g_3)\) and \(h(j)\)
+exactly (Table~\ref{tab:N0}).
+
+\emph{Canonical heights.} Let \(\gamma\) be an affine point and let \(F\) be a
+number field containing its coordinates. At every place \(v\) of \(F\) we have
+\(|y|_v^2\le c_v\max\{1,|x|_v\}^3\) with \(c_v=\max\{|4|_v,|g_2|_v,|g_3|_v\}\)
+if \(v\) is finite and \(c_v=4+|g_2|_v+|g_3|_v\) if \(v\) is infinite. Hence
+\(h(1:x:y)\le\frac32h(x)+c\) with \(c\) independent of \(\gamma\). Also
+\(|h(x)-h(\xi)|\) is bounded, since \(x=\xi+a_2/3\). Applying this to
+\(n\gamma\) and letting \(n\to\infty\) gives
+\(\hat h_{\mathrm{D}}(\gamma)\le\frac32\hat h(\gamma)\). Hence
+\(\hat h_{\mathrm{D}}(\gamma_i)\le\frac32M_{ii}\) for \(i\le r\), and
+\(\hat h_{\mathrm{D}}(\gamma_{r+1})=0\).
+
+\emph{Periods.} Since \(\Lambda=\overline\Lambda\) and
+\(\Lambda\not\subset i\mathbb R\), some \(\omega_{j}\) of the reduced basis
+\((\omega_1,\omega_2)\) has \(\Re\omega_j\neq0\). Then
+\(\omega_j+\overline{\omega_j}\) is a nonzero real period, so
+\(\omega\le2|\omega_j|\le2|\tau||\omega_1|\). Write \(j(\tau)=q^{-1}+\sum_{m\ge0}c(m)q^m\)
+with \(q=e^{2\pi i\tau}\). Here \(c(m)\ge0\), because \(j=E_4^3\cdot\Delta^{-1}\)
+and both \(E_4=1+240\sum\sigma_3(m)q^m\) and
+\(\Delta^{-1}=q^{-1}\prod(1-q^m)^{-24}\) have nonnegative coefficients. Since
+\(|q|\le q_0=e^{-\pi\sqrt3}\) on the fundamental domain,
+\(|q|^{-1}\le|j|+c_0\) with \(c_0=j(i\sqrt3/2)-q_0^{-1}<2079\). The script
+evaluates \(c_0\) from the two products with explicit tail bounds. So
+\(\sqrt3/2\le\operatorname{Im}\tau\le Y:=\log(|j|+c_0)/(2\pi)\) and
+\(|\tau|^2\le\frac14+Y^2\). Since \(|u_i|\le\omega\) for all \(i\le r+1\),
+\[
+  \frac{3\pi|u_i|^2}{|\omega_1|^2\operatorname{Im}\tau}\le
+  \frac{3\pi\cdot4|\tau|^2}{\operatorname{Im}\tau}\le
+  \frac{12\pi(\frac14+Y^2)}{\sqrt3/2}=:\Theta_E .
+\]
+
+\emph{Choice of parameters.} Take
+\(\log V_1=\dots=\log V_{r+1}=\log V:=\max\{\Theta_E,\,h,\,
+\frac32\max_iM_{ii}\}\), with the upper bounds of the script (in all
+twenty cases the maximum is \(\Theta_E\)). Take \(E=e\) and
+\(\log B=L_0+\log N\) with
+\(L_0=\max\{e\,h,\log V\}+\log(2gr)\). Then (3) holds. Condition (1) holds since
+\(\log B\ge\log V\). Condition (2) holds since \(\log B\ge eh\) and
+\(h(\beta_i)\le\log\max\{gN,\,g(rN+1)/2\}\le\log(2grN)\). With \(D=1\),
+condition (3) implies that every term of the minimum in (4) is at least \(e\),
+so (4) holds with \(E=e\). Thus \(\log E=\log(DE)=1\), and the theorem gives
+\[
+  \log|g\,u(P)|>-C_{r+1}(\log B+1)(\log\log B+h+1)^{r+2}(\log V)^{r+1}.
+\]
+
+\emph{Conclusion.} Comparing with \eqref{eq:upper} and putting
+\(t=\log N\ge0\), we get \(\lambda_Ee^{2t}<G(t)\), where
+\[
+  G(t)=U_E+2\log(\sqrt2g)+2C_{r+1}(L_0+t+1)\bigl(\log(L_0+t)+h+1\bigr)^{r+2}(\log V)^{r+1}.
+\]
+Write \(G=G_0+\Phi\) with \(G_0=U_E+2\log(\sqrt2 g)>0\). Then
+\(\Phi'/\Phi\le(r+3)/(L_0+t)<2\), because \(L_0>(r+3)/2\). So \(G(t)e^{-2t}\)
+is decreasing. The script checks in interval arithmetic that
+\(\lambda_E10^{2d_E}>G(d_E\log10)\). Hence \(\lambda_Ee^{2t}>G(t)\) for all
+\(t\ge d_E\log10\), and therefore \(N<10^{d_E}\).
+\end{proof}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llccccccccc}
+\toprule
+$(k,l)$ & $D,D'$ & $r$ & $g$ & $\lambda_E\ge$ & $U_E\le$ & $h\le$ & $Y\le$ & $\log V\le$ & $N_{\mathrm{small}}$ & $d_E$\\
+\midrule
+(3,2) & 1 & 1 & 1 & 0.2022 & 7.55 & 11.62 & 1.36 & 91.2 & 7 & 27\\
+(3,2) & 2 & 1 & 1 & 0.0397 & 6.16 & 10.23 & 1.35 & 89.3 & 15 & 27\\
+(4,2) & 2 & 2 & 2 & 0.4222 & 10.84 & 13.78 & 1.37 & 92.1 & 7 & 42\\
+(4,2) & 6 & 2 & 2 & 0.5907 & 11.91 & 14.51 & 1.22 & 75.3 & 6 & 42\\
+(4,3) & 2, 1 & 1 & 1 & 0.0397 & 6.16 & 10.23 & 1.35 & 89.3 & 15 & 27\\
+(4,3) & 2, 2 & 1 & 1 & 0.0492 & 4.77 & 8.85 & 1.24 & 77.6 & 12 & 27\\
+(4,3) & 6, 1 & 2 & 1 & 0.4186 & 8.36 & 10.23 & 1.33 & 87.7 & 5 & 42\\
+(4,3) & 6, 2 & 1 & 3 & 1.5348 & 6.97 & 8.85 & 1.45 & 102.3 & 2 & 26\\
+(6,2) & 12 & 2 & 1 & 0.8106 & 14.84 & 15.55 & 1.32 & 86.5 & 5 & 42\\
+(6,2) & 24 & 2 & 1 & 0.5488 & 16.22 & 14.16 & 1.32 & 85.9 & 7 & 42\\
+(6,2) & 60 & 2 & 2 & 0.5803 & 18.06 & 20.04 & 1.43 & 98.8 & 8 & 43\\
+(6,2) & 120 & 3 & 1 & 0.4163 & 19.44 & 23.09 & 1.25 & 78.7 & 10 & 62\\
+(6,4) & 12, 2 & 2 & 1 & 0.5489 & 13.45 & 14.16 & 1.32 & 85.9 & 6 & 42\\
+(6,4) & 12, 6 & 2 & 1 & 0.7728 & 15.65 & 15.59 & 1.33 & 87.1 & 6 & 42\\
+(6,4) & 24, 2 & 2 & 1 & 0.2668 & 14.84 & 14.81 & 1.35 & 89.2 & 10 & 43\\
+(6,4) & 24, 6 & 2 & 1 & 0.5441 & 17.03 & 16.96 & 1.32 & 86.1 & 7 & 42\\
+(6,4) & 60, 2 & 3 & 1 & 0.4164 & 16.67 & 18.93 & 1.25 & 78.7 & 9 & 62\\
+(6,4) & 60, 6 & 2 & 1 & 0.7211 & 18.87 & 20.45 & 1.33 & 87.2 & 7 & 43\\
+(6,4) & 120, 2 & 2 & 1 & 0.4524 & 18.06 & 21.82 & 1.23 & 75.9 & 9 & 43\\
+(6,4) & 120, 6 & 2 & 1 & 0.4525 & 20.25 & 23.77 & 1.35 & 90.0 & 9 & 43\\
+\bottomrule
+\end{tabular}
+\caption{Data of Proposition~\ref{prop:N0}. Here $\lambda_E$ is the certified
+lower bound for the smallest eigenvalue of the height pairing matrix (in the
+normalisation $\hat h\approx h(\xi)$), $U_E$ is Silverman's upper bound
+for $\hat h-h(\xi)$, $h$ and $Y\ge\operatorname{Im}\tau$ are as in Theorem~\ref{thm:david},
+and $N<10^{d_E}$. Lower bounds are rounded down and upper bounds up.}
+\label{tab:N0}
+\end{table}
+
+
+From the integral points we keep those with $\xi\equiv0\pmod A$, put $x=\xi/A$, then impose the remaining conditions ($s^2=4Z+5$ or $4V+25$ a square, parity of $Y$, divisibility by $D$), recover $(n,m)$, and finally test the actual equality $M(n,k)=M(m,l)$ together with $m\ge n+k$. The surviving pairs are exactly those listed in Theorem~\ref{thm:B}; all other integral points correspond to negative or degenerate values or to overlapping blocks (for instance $M(1,3)=M(2,2)$, $M(0,4)=M(2,2)$, $M(5,4)=M(6,3)$, $M(3,6)=M(6,4)$). \qed
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llllc}
+\toprule
+$(k,l)$ & $D,\ D'$ & minimal model $[a_1,a_2,a_3,a_4,a_6]$ & conductor (label) & rank\\
+\midrule
+(3,2) & 1 & $[0,0,1,-1,0]$ & 37 (37a1) & 1\\
+(3,2) & 2 & $[0,0,0,-4,4]$ & 88 (88a1) & 1\\
+(4,2) & 2 & $[0,1,0,-65,-161]$ & 1088 (1088j2) & 2\\
+(4,2) & 6 & $[0,0,0,-12,7760]$ & 6336 (6336v2) & 2\\
+(4,3) & 2, 1 & $[0,0,0,-4,4]$ & 88 (88a1) & 1\\
+(4,3) & 2, 2 & $[0,0,0,-1,1]$ & 92 (92b1) & 1\\
+(4,3) & 6, 1 & $[0,0,0,-36,36]$ & 8424 (8424b1) & 2\\
+(4,3) & 6, 2 & $[0,0,0,-9,9]$ & 324 (324c1) & 1\\
+(6,2) & 12 & $[0,0,0,-84,-79]$ & 36252 & 2\\
+(6,2) & 24 & $[0,0,1,-21,0]$ & 2439 (2439a1) & 2\\
+(6,2) & 60 & $[0,0,0,-2100,30625]$ & 44100 & 2\\
+(6,2) & 120 & $[0,0,1,-525,10156]$ & 232425 & 3\\
+(6,4) & 12, 2 & $[0,0,1,-21,0]$ & 2439 (2439a1) & 2\\
+(6,4) & 12, 6 & $[0,-1,1,-2,0]$ & 709 (709a1) & 2\\
+(6,4) & 24, 2 & $[0,0,0,-84,164]$ & 3384 (3384c1) & 2\\
+(6,4) & 24, 6 & $[0,1,0,-9,-5]$ & 1576 (1576a1) & 2\\
+(6,4) & 60, 2 & $[0,0,1,-525,10156]$ & 232425 & 3\\
+(6,4) & 60, 6 & $[0,1,1,-58,44]$ & 17525 & 2\\
+(6,4) & 120, 2 & $[0,0,0,-2100,182500]$ & 2838600 & 2\\
+(6,4) & 120, 6 & $[0,-1,0,-233,1837]$ & 26200 & 2\\
+\bottomrule
+\end{tabular}
+\caption{Minimal models of the twenty Weierstrass equations (19 distinct models, 17 isomorphism classes). Cremona labels are given for conductor $<10000$ (the part of the database available to us). The case $(3,2)$, $D=1$ is Mordell's equation $y(y+1)=x(x+1)(x+2)$ \cite{mordell}.}
+\label{tab:curves}
+\end{table}
+
+\subsection*{Independent checks}
+(i) An independent re-implementation of the reductions for $(3,2)$, $(4,2)$, $(6,2)$, using different models (e.g.\ the variable $s=2a+3$ for $(4,2)$) and letting $D$ run over \emph{all} divisors of $(k-1)!$, gives the same candidate lists and the same solutions. (It used SageMath's \texttt{S\_integral\_points}, which shares the reduction step discussed above, so it checks the reductions rather than the integral points.)
+(ii) A direct search, inverting $M(m,l)$ through integer $l$-th roots and Lemma~\ref{lem:F1} only, finds no further solution for $n\le10^{10}$ in case $(3,2)$, $n\le 3\cdot10^9$ in cases $(4,2)$, $(4,3)$, and $n\le1.5\cdot10^8$ in cases $(6,2)$, $(6,4)$.
+
+\section{The remaining small pairs}
+
+For $l<k\le 6$ the pairs not covered are $(5,2)$, $(5,3)$, $(5,4)$, $(6,3)$ and $(6,5)$.
+\begin{itemize}
+\item $(5,2)$ and $(5,4)$ lead to genus-two curves $Y^2=\tfrac4D P_5+1$ and $Z^2=\tfrac{D'}{D}P_5+1$ ($D\in\mathcal D_5$, $D'\in\mathcal D_4$) (with $P_5$ odd in $a+2$); their integral points need Chabauty-type or abelian-logarithm methods.
+\item $(6,3)$ leads to the plane cubics $C_{D,D'}:\ D'\,V(V+4)(V+6)=D\,(u^3-u)$, with $V=a^2+5a$, $u=m+2$, $D\in\mathcal D_6$, $D'\in\mathcal D_3$ (equivalently $D'(W^3-84W-160)=27D(u^3-u)$ with $W=3V+10$; note $W^3-84W-160=(W-10)(W+2)(W+8)$). They have the nine affine rational points with $V\in\{0,-4,-6\}$, $u\in\{0,\pm1\}$, so they are elliptic curves; their Jacobians have ranks between $1$ and $4$ (\texttt{caso\_63.py}), so finiteness of $C_{D,D'}(\mathbb Q)$ is not available. The obstacle is integrality: the three points at infinity, given by $D'V^3=Du^3$, are not rational because $D/D'$ is never a cube, so integral points of $C_{D,D'}$ need not map to ($S$-)integral points of a Weierstrass model. The elliptic logarithm method still applies (the linear form then involves the logarithm of a point defined over a cubic field; see \cite{st03} for general genus-one equations), but we have not carried it out.
+\item $(5,3)$ and $(6,5)$ give curves of higher genus.
+\end{itemize}
+A direct search over all $2\le k,l\le 8$, $k\ne l$, and $0\le n\le 2\cdot10^5$ (inverting $M(m,l)$ through integer $l$-th roots, with the defect running over all divisors of $(l-1)!$) finds exactly the seven solutions listed in the introduction; in particular $M(2,5)=M(19,2)$ is the only solution of type $(5,2)$ and $M(0,7)=M(19,2)$ the only one with $k=7$ in that range. A faster search with $128$-bit integers extends this to $n\le3\cdot10^7$ for $(5,2)$, $(5,3)$, $(5,4)$ (only $M(2,5)=M(19,2)$) and to $n\le2.5\cdot10^6$ for $(6,3)$ (none). We leave these cases open.
+
+\section*{Reproducibility}
+Scripts and outputs: \texttt{l\_mayor\_k\_v2.py} (Theorem~\ref{thm:A}); \texttt{genero1.py} (reductions and integral points, Theorem~\ref{thm:B}); \texttt{apendice\_curvas.py} (data of Appendix~\ref{app}); \texttt{cota\_inicial\_david.py} (Proposition~\ref{prop:N0}); \texttt{reduccion\_lll\_corregida.py} (corrected reduction and exact enumeration); \texttt{puntos\_enteros\_alta\_precision.py} (3000-bit rerun of SageMath's routine); \texttt{verifica\_curvas\_pari.py} (PARI cross-check); \texttt{caso\_63.py}; \texttt{busqueda\_mixta.py} and \texttt{busqueda\_directa\_u128.c} for the direct searches; and an independent review folder with re-implementations and saturation certificates. Software: SageMath 10.8 (passagemath 10.8.15), PARI/GP 2.19.1, mwrank (eclib), Python 3.13. [Public repository and archived DOI: to be added.]
+
+\section*{Acknowledgement}
+The computations and the drafting of this note were carried out with the assistance of an AI system (Claude, Anthropic). The reductions, Theorem~\ref{thm:A} and the integral point computations were re-implemented independently, and two adversarial reviews of the drafts led to the corrections described in Section~4. We thank a reader of the first draft for the improved bound of Lemma~\ref{lem:F3} and for the remarks on the case $(6,3)$.
+
+\appendix
+\section{Computational data for Theorem~\ref{thm:B}}\label{app}
+For each equation $y^2=Ax^3+Bx^2+Cx+E$ of Section~4 we list the integral model $\eta^2=\xi^3+a_2\xi^2+a_4\xi+a_6$ as $[a_2,a_4,a_6]$, the order $|T|$ of the torsion subgroup, generators $(\xi,\eta)$ of a saturated subgroup of rank $r$ (the rank of Table~\ref{tab:curves}), the final bound $H$ of the corrected reduction started from Proposition~\ref{prop:N0} (it refers to the basis of $E(\mathbb Q)\cap E^0(\mathbb R)$ used in the computation), and the integers $x=\xi/A$ coming from integral points with $\xi\equiv0\pmod A$. The complete lists of integral points, with both coordinates, are in \texttt{apendice\_curvas.json}.
+
+{\scriptsize
+\begin{longtable}{lllcp{4.2cm}cp{3.2cm}}
+\toprule
+$(k,l)$ & $D,D'$ & $[a_2,a_4,a_6]$ & $|T|$ & generators & $H$ & $x$\\
+\midrule
+(3,2) & 1 & $[12,32,16]$ & 1 & \footnotesize $(-4,-4)$ & 8 & $-2, -1, 0, 1, 5$\\
+(3,2) & 2 & $[6,8,4]$ & 1 & \footnotesize $(0,-2)$ & 18 & $-2, -1, 0, 2, 3, 154$\\
+(4,2) & 2 & $[40,-512,-20480]$ & 2 & \footnotesize $(-36,56); (-32,64)$ & 8 & $-1, 1, 3, 5, 29, 207$\\
+(4,2) & 6 & $[120,4608,552960]$ & 2 & \footnotesize $(-96,576); (-84,648)$ & 7 & $-1, 1, 7, 11, 109$\\
+(4,3) & 2, 1 & $[6,8,4]$ & 1 & \footnotesize $(0,-2)$ & 18 & $-2, -1, 0, 2, 3, 154$\\
+(4,3) & 2, 2 & $[3,2,1]$ & 1 & \footnotesize $(0,1)$ & 15 & $-2, -1, 0, 2, 4, 55$\\
+(4,3) & 6, 1 & $[18,72,36]$ & 1 & \footnotesize $(-8,10); (-6,-6)$ & 7 & $-2, -1, 0, 3, 7, 10, 364$\\
+(4,3) & 6, 2 & $[9,18,9]$ & 3 & \footnotesize $(-6,3)$ & 3 & $-2, -1, 0, 4$\\
+(6,2) & 12 & $[480,55296,331776]$ & 1 & \footnotesize $(-288,576); (-192,576)$ & 6 & $-6, -4, 0, 3, 14, 38, 7584$\\
+(6,2) & 24 & $[960,221184,5308416]$ & 1 & \footnotesize $(-576,2304); (-560,2624)$ & 8 & $-6, -4, 0, 6, 8, 14, 120, 990$\\
+(6,2) & 60 & $[2400,1382400,207360000]$ & 2 & \footnotesize $(-1440,14400); (0,-14400)$ & 8 & $-6, -4, -1, 0, 6, 15, 104, 255, 846$\\
+(6,2) & 120 & $[4800,5529600,3317760000]$ & 1 & \footnotesize $(-3456,16128); (-3200,44800); (-2880,57600)$ & 11 & $-6, -4, 0, 6, 14, 30, 50, 204, 216, 2516$\\
+(6,4) & 12, 2 & $[240,13824,82944]$ & 1 & \footnotesize $(-144,288); (-140,328)$ & 8 & $-6, -4, 0, 6, 8, 14, 120, 990$\\
+(6,4) & 12, 6 & $[720,124416,746496]$ & 1 & \footnotesize $(-396,1512); (-288,-864)$ & 6 & $-6, -4, 0, 2, 6, 20, 62, 60762$\\
+(6,4) & 24, 2 & $[480,55296,1327104]$ & 1 & \footnotesize $(-288,1152); (0,-1152)$ & 11 & $-6, -4, -3, 0, 2, 5, 12, 24, 36$\\
+(6,4) & 24, 6 & $[1440,497664,11943936]$ & 1 & \footnotesize $(-720,5184); (-576,-3456)$ & 8 & $-6, -5, -4, 0, 2, 4, 11, 24, 26, 180, 22440$\\
+(6,4) & 60, 2 & $[1200,345600,51840000]$ & 1 & \footnotesize $(-864,2016); (-800,5600); (-720,7200)$ & 10 & $-6, -4, 0, 6, 14, 30, 50, 204, 216, 2516$\\
+(6,4) & 60, 6 & $[3600,3110400,466560000]$ & 1 & \footnotesize $(-2160,21600); (-1440,21600)$ & 7 & $-6, -4, 0, 10, 120$\\
+(6,4) & 120, 2 & $[2400,1382400,829440000]$ & 1 & \footnotesize $(-1440,28800); (0,28800)$ & 9 & $-6, -4, 0, 9, 60, 189716$\\
+(6,4) & 120, 6 & $[7200,12441600,7464960000]$ & 1 & \footnotesize $(-4320,86400); (-2880,86400)$ & 9 & $-6, -4, -1, 0, 20, 36, 434$\\
+\bottomrule
+\end{longtable}}
+
+\begin{thebibliography}{99}
+\bibitem{david} S.~David, Minorations de formes lin\'eaires de logarithmes elliptiques, M\'em.\ Soc.\ Math.\ France (N.S.) 62 (1995), doi:10.24033/msmf.376.
+\bibitem{silverman90} J.~H.~Silverman, The difference between the Weil height and the canonical height on elliptic curves, Math.\ Comp.\ 55 (1990), 723--743.
+\bibitem{bloom} T.~F.~Bloom, Erd\H{o}s Problems, Problem \#677, \url{https://www.erdosproblems.com/677}.
+\bibitem{cambie} S.~Cambie, Resolution of an Erd\H{o}s' problem on least common multiples, preprint, arXiv:2410.09138 (2024).
+\bibitem{db} P.~Danesh and R.~Bianchetti, Prime-power transport and a three-site reduction, Int.\ J.\ Math.\ Trends Technol.\ 72(9) (2026), 1--33, doi:10.14445/22315373/IJMTT-V72I9P101.
+\bibitem{cohen} H.~Cohen, Number Theory, Vol.~I: Tools and Diophantine Equations, Grad.\ Texts in Math.\ 239, Springer, 2007.
+\bibitem{erdos79} P.~Erd\H{o}s, Some unconventional problems in number theory, Math.\ Mag.\ 52 (1979), 67--70.
+\bibitem{farhi} B.~Farhi, Nontrivial lower bounds for the least common multiple of some finite sequences of integers, J.\ Number Theory 125 (2007), 393--411; arXiv:0803.0290.
+\bibitem{fk} B.~Farhi and D.~Kane, New results on the least common multiple of consecutive integers, Proc.\ Amer.\ Math.\ Soc.\ 137 (2009), 1933--1939, doi:10.1090/S0002-9939-08-09730-X.
+\bibitem{guy} R.~K.~Guy, Unsolved Problems in Number Theory, 3rd ed., Springer, 2004.
+\bibitem{hy} S.~Hong and Y.~Yang, On the periodicity of an arithmetical function, C.\ R.\ Math.\ Acad.\ Sci.\ Paris 346 (2008), 717--721, doi:10.1016/j.crma.2008.05.019.
+\bibitem{julsgaard} T.~Julsgaard, Erd\H{o}s's least common multiple problem for block lengths five and six, preprint (2026), \url{https://github.com/T-Julsgaard/Erdos677}.
+\bibitem{mb} R.~A.~Macleod and I.~Barrodale, On equal products of consecutive integers, Canad.\ Math.\ Bull.\ 13 (1970), 255--259, doi:10.4153/CMB-1970-052-8.
+\bibitem{mordell} L.~J.~Mordell, On the integer solutions of $y(y+1)=x(x+1)(x+2)$, Pacific J.\ Math.\ 13 (1963), 1347--1351.
+\bibitem{ponnudurai} T.~Ponnudurai, The diophantine equation $y(y+1)(y+2)(y+3)=3x(x+1)(x+2)(x+3)$, J.\ London Math.\ Soc.\ (2) 10 (1975), 232--240, doi:10.1112/jlms/s2-10.2.232.
+\bibitem{smart} N.~P.~Smart, The Algorithmic Resolution of Diophantine Equations, Cambridge Univ.\ Press, 1998.
+\bibitem{st} R.~J.~Stroeker and N.~Tzanakis, Solving elliptic diophantine equations by estimating linear forms in elliptic logarithms, Acta Arith.\ 67 (1994), 177--196.
+\bibitem{st03} R.~J.~Stroeker and N.~Tzanakis, Computing all integer solutions of a genus 1 equation, Math.\ Comp.\ 72 (2003), 1917--1933.
+\bibitem{gpz} J.~Gebel, A.~Peth\H{o} and H.~G.~Zimmer, Computing integral points on elliptic curves, Acta Arith.\ 68 (1994), 171--192.
+\end{thebibliography}
+\end{document}

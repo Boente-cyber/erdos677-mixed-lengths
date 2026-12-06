@@ -1,0 +1,171 @@
+FRONTERA DUDOSA k=2 l=3 N=2
+(2,3) m en [2,2] (1 valores), coincidencias validas 0, solapadas 0
+(2,4) m en [2,2] (1 valores), coincidencias validas 0, solapadas 0
+FRONTERA DUDOSA+ k=3 l=4 N=5
+(3,4) m en [3,5] (3 valores), coincidencias validas 0, solapadas 0
+(2,5) m en [2,2] (1 valores), coincidencias validas 0, solapadas 0
+(3,5) m en [3,4] (2 valores), coincidencias validas 0, solapadas 0
+FRONTERA DUDOSA+ k=4 l=5 N=11
+(4,5) m en [4,11] (8 valores), coincidencias validas 0, solapadas 3
+(2,6) m en [2,3] (2 valores), coincidencias validas 0, solapadas 0
+(3,6) m en [3,4] (2 valores), coincidencias validas 0, solapadas 0
+(4,6) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+FRONTERA DUDOSA+ k=5 l=6 N=59
+(5,6) m en [5,59] (55 valores), coincidencias validas 0, solapadas 11
+(2,7) m en [2,3] (2 valores), coincidencias validas 0, solapadas 0
+(3,7) m en [3,5] (3 valores), coincidencias validas 0, solapadas 0
+(4,7) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+(5,7) m en [5,18] (14 valores), coincidencias validas 0, solapadas 1
+FRONTERA DUDOSA+ k=6 l=7 N=59
+(6,7) m en [6,59] (54 valores), coincidencias validas 0, solapadas 11
+(2,8) m en [2,4] (3 valores), coincidencias validas 0, solapadas 0
+(3,8) m en [3,5] (3 valores), coincidencias validas 0, solapadas 0
+(4,8) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+(5,8) m en [5,13] (9 valores), coincidencias validas 0, solapadas 0
+(6,8) m en [6,20] (15 valores), coincidencias validas 0, solapadas 1
+FRONTERA DUDOSA+ k=7 l=8 N=419
+(7,8) m en [7,419] (413 valores), coincidencias validas 0, solapadas 32
+(2,9) m en [2,4] (3 valores), coincidencias validas 0, solapadas 0
+(3,9) m en [3,5] (3 valores), coincidencias validas 0, solapadas 0
+(4,9) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+(5,9) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,9) m en [6,14] (9 valores), coincidencias validas 0, solapadas 0
+(7,9) m en [7,57] (51 valores), coincidencias validas 0, solapadas 5
+FRONTERA DUDOSA+ k=8 l=9 N=839
+(8,9) m en [8,839] (832 valores), coincidencias validas 0, solapadas 45
+(2,10) m en [2,4] (3 valores), coincidencias validas 0, solapadas 0
+(3,10) m en [3,6] (4 valores), coincidencias validas 0, solapadas 0
+(4,10) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+(5,10) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,10) m en [6,13] (8 valores), coincidencias validas 0, solapadas 0
+(7,10) m en [7,31] (25 valores), coincidencias validas 0, solapadas 1
+(8,10) m en [8,86] (79 valores), coincidencias validas 0, solapadas 8
+FRONTERA DUDOSA+ k=9 l=10 N=2519
+(9,10) m en [9,2519] (2511 valores), coincidencias validas 0, solapadas 76
+(2,11) m en [2,5] (4 valores), coincidencias validas 0, solapadas 0
+(3,11) m en [3,6] (4 valores), coincidencias validas 0, solapadas 0
+(4,11) m en [4,7] (4 valores), coincidencias validas 0, solapadas 0
+(5,11) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,11) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,11) m en [7,23] (17 valores), coincidencias validas 0, solapadas 0
+(8,11) m en [8,42] (35 valores), coincidencias validas 0, solapadas 2
+(9,11) m en [9,158] (150 valores), coincidencias validas 0, solapadas 13
+FRONTERA DUDOSA+ k=10 l=11 N=2519
+(10,11) m en [10,2519] (2510 valores), coincidencias validas 0, solapadas 76
+(2,12) m en [2,5] (4 valores), coincidencias validas 0, solapadas 0
+(3,12) m en [3,6] (4 valores), coincidencias validas 0, solapadas 0
+(4,12) m en [4,8] (5 valores), coincidencias validas 0, solapadas 0
+(5,12) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,12) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,12) m en [7,20] (14 valores), coincidencias validas 0, solapadas 0
+(8,12) m en [8,30] (23 valores), coincidencias validas 0, solapadas 0
+(9,12) m en [9,65] (57 valores), coincidencias validas 0, solapadas 2
+(10,12) m en [10,166] (157 valores), coincidencias validas 0, solapadas 11
+FRONTERA DUDOSA k=11 l=12 N=27720
+(11,12) m en [11,27720] (27710 valores), coincidencias validas 0, solapadas 167
+(2,13) m en [2,6] (5 valores), coincidencias validas 0, solapadas 0
+(3,13) m en [3,7] (5 valores), coincidencias validas 0, solapadas 0
+(4,13) m en [4,8] (5 valores), coincidencias validas 0, solapadas 0
+(5,13) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,13) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,13) m en [7,18] (12 valores), coincidencias validas 0, solapadas 0
+(8,13) m en [8,25] (18 valores), coincidencias validas 0, solapadas 0
+(9,13) m en [9,42] (34 valores), coincidencias validas 0, solapadas 1
+(10,13) m en [10,69] (60 valores), coincidencias validas 0, solapadas 2
+(11,13) m en [11,576] (566 valores), coincidencias validas 0, solapadas 25
+FRONTERA DUDOSA+ k=12 l=13 N=27719
+(12,13) m en [12,27719] (27708 valores), coincidencias validas 0, solapadas 167
+(2,14) m en [2,6] (5 valores), coincidencias validas 0, solapadas 0
+(3,14) m en [3,7] (5 valores), coincidencias validas 0, solapadas 0
+(4,14) m en [4,8] (5 valores), coincidencias validas 0, solapadas 0
+(5,14) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,14) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,14) m en [7,17] (11 valores), coincidencias validas 0, solapadas 0
+(8,14) m en [8,22] (15 valores), coincidencias validas 0, solapadas 0
+(9,14) m en [9,33] (25 valores), coincidencias validas 0, solapadas 0
+(10,14) m en [10,45] (36 valores), coincidencias validas 0, solapadas 0
+(11,14) m en [11,162] (152 valores), coincidencias validas 0, solapadas 4
+(12,14) m en [12,600] (589 valores), coincidencias validas 0, solapadas 20
+FRONTERA DUDOSA+ k=13 l=14 N=360359
+(13,14) m en [13,360359] (360347 valores), coincidencias validas 0, solapadas 359
+(2,15) m en [2,6] (5 valores), coincidencias validas 0, solapadas 0
+(3,15) m en [3,8] (6 valores), coincidencias validas 0, solapadas 0
+(4,15) m en [4,9] (6 valores), coincidencias validas 0, solapadas 0
+(5,15) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,15) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,15) m en [7,17] (11 valores), coincidencias validas 0, solapadas 0
+(8,15) m en [8,21] (14 valores), coincidencias validas 0, solapadas 0
+(9,15) m en [9,29] (21 valores), coincidencias validas 0, solapadas 0
+(10,15) m en [10,36] (27 valores), coincidencias validas 0, solapadas 0
+(11,15) m en [11,88] (78 valores), coincidencias validas 0, solapadas 1
+(12,15) m en [12,171] (160 valores), coincidencias validas 0, solapadas 7
+(13,15) m en [13,2246] (2234 valores), coincidencias validas 0, solapadas 41
+FRONTERA DUDOSA+ k=14 l=15 N=360359
+(14,15) m en [14,360359] (360346 valores), coincidencias validas 0, solapadas 356
+(2,16) m en [2,7] (6 valores), coincidencias validas 0, solapadas 0
+(3,16) m en [3,8] (6 valores), coincidencias validas 0, solapadas 0
+(4,16) m en [4,9] (6 valores), coincidencias validas 0, solapadas 0
+(5,16) m en [5,11] (7 valores), coincidencias validas 0, solapadas 0
+(6,16) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,16) m en [7,16] (10 valores), coincidencias validas 0, solapadas 0
+(8,16) m en [8,20] (13 valores), coincidencias validas 0, solapadas 0
+(9,16) m en [9,26] (18 valores), coincidencias validas 0, solapadas 0
+(10,16) m en [10,31] (22 valores), coincidencias validas 0, solapadas 0
+(11,16) m en [11,61] (51 valores), coincidencias validas 0, solapadas 0
+(12,16) m en [12,93] (82 valores), coincidencias validas 0, solapadas 3
+(13,16) m en [13,422] (410 valores), coincidencias validas 0, solapadas 9
+(14,16) m en [14,2324] (2311 valores), coincidencias validas 0, solapadas 39
+FRONTERA DUDOSA k=15 l=16 N=360360
+(15,16) m en [15,360360] (360346 valores), coincidencias validas 0, solapadas 352
+(2,17) m en [2,7] (6 valores), coincidencias validas 0, solapadas 0
+(3,17) m en [3,8] (6 valores), coincidencias validas 0, solapadas 0
+(4,17) m en [4,10] (7 valores), coincidencias validas 0, solapadas 0
+(5,17) m en [5,12] (8 valores), coincidencias validas 0, solapadas 0
+(6,17) m en [6,12] (7 valores), coincidencias validas 0, solapadas 0
+(7,17) m en [7,16] (10 valores), coincidencias validas 0, solapadas 0
+(8,17) m en [8,19] (12 valores), coincidencias validas 0, solapadas 0
+(9,17) m en [9,24] (16 valores), coincidencias validas 0, solapadas 0
+(10,17) m en [10,28] (19 valores), coincidencias validas 0, solapadas 0
+(11,17) m en [11,49] (39 valores), coincidencias validas 0, solapadas 0
+(12,17) m en [12,65] (54 valores), coincidencias validas 0, solapadas 1
+(13,17) m en [13,186] (174 valores), coincidencias validas 0, solapadas 2
+(14,17) m en [14,442] (429 valores), coincidencias validas 0, solapadas 8
+(15,17) m en [15,2401] (2387 valores), coincidencias validas 0, solapadas 37
+FRONTERA DUDOSA+ k=16 l=17 N=720719
+(16,17) m en [16,720719] (720704 valores), coincidencias validas 0, solapadas 456
+(2,18) m en [2,8] (7 valores), coincidencias validas 0, solapadas 0
+(3,18) m en [3,9] (7 valores), coincidencias validas 0, solapadas 0
+(4,18) m en [4,10] (7 valores), coincidencias validas 0, solapadas 0
+(5,18) m en [5,12] (8 valores), coincidencias validas 0, solapadas 0
+(6,18) m en [6,13] (8 valores), coincidencias validas 0, solapadas 0
+(7,18) m en [7,16] (10 valores), coincidencias validas 0, solapadas 0
+(8,18) m en [8,19] (12 valores), coincidencias validas 0, solapadas 0
+(9,18) m en [9,23] (15 valores), coincidencias validas 0, solapadas 0
+(10,18) m en [10,26] (17 valores), coincidencias validas 0, solapadas 0
+(11,18) m en [11,42] (32 valores), coincidencias validas 0, solapadas 0
+(12,18) m en [12,52] (41 valores), coincidencias validas 0, solapadas 0
+(13,18) m en [13,115] (103 valores), coincidencias validas 0, solapadas 0
+(14,18) m en [14,195] (182 valores), coincidencias validas 0, solapadas 1
+(15,18) m en [15,461] (447 valores), coincidencias validas 0, solapadas 9
+(16,18) m en [16,3500] (3485 valores), coincidencias validas 0, solapadas 49
+FRONTERA DUDOSA+ k=17 l=18 N=12252239
+(17,18) m en [17,12252239] (12252223 valores), coincidencias validas 0, solapadas 937
+(2,19) m en [2,8] (7 valores), coincidencias validas 0, solapadas 0
+(3,19) m en [3,9] (7 valores), coincidencias validas 0, solapadas 0
+(4,19) m en [4,10] (7 valores), coincidencias validas 0, solapadas 0
+(5,19) m en [5,12] (8 valores), coincidencias validas 0, solapadas 0
+(6,19) m en [6,13] (8 valores), coincidencias validas 0, solapadas 0
+(7,19) m en [7,16] (10 valores), coincidencias validas 0, solapadas 0
+(8,19) m en [8,19] (12 valores), coincidencias validas 0, solapadas 0
+(9,19) m en [9,23] (15 valores), coincidencias validas 0, solapadas 0
+(10,19) m en [10,25] (16 valores), coincidencias validas 0, solapadas 0
+(11,19) m en [11,38] (28 valores), coincidencias validas 0, solapadas 0
+(12,19) m en [12,44] (33 valores), coincidencias validas 0, solapadas 0
+(13,19) m en [13,84] (72 valores), coincidencias validas 0, solapadas 0
+(14,19) m en [14,121] (108 valores), coincidencias validas 0, solapadas 0
+(15,19) m en [15,204] (190 valores), coincidencias validas 0, solapadas 2
+(16,19) m en [16,604] (589 valores), coincidencias validas 0, solapadas 15
+(17,19) m en [17,14850] (14834 valores), coincidencias validas 0, solapadas 84
+FRONTERA DUDOSA+ k=18 l=19 N=12252239
+(18,19) m en [18,12252239] (12252222 valores), coincidencias validas 0, solapadas 936
+total m por par: 26399375

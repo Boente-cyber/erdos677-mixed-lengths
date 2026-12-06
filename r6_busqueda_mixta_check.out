@@ -1,0 +1,14 @@
+l=2: lcm(1..l-1)=1  D_l=[1]  no cubiertos por busqueda_mixta=[]  fraccion de m afectados=0/1
+l=3: lcm(1..l-1)=2  D_l=[1, 2]  no cubiertos por busqueda_mixta=[]  fraccion de m afectados=0/2
+l=4: lcm(1..l-1)=6  D_l=[2, 6]  no cubiertos por busqueda_mixta=[]  fraccion de m afectados=0/6
+l=5: lcm(1..l-1)=12  D_l=[2, 4, 6, 8, 12, 24]  no cubiertos por busqueda_mixta=[8, 24]  fraccion de m afectados=3/12
+l=6: lcm(1..l-1)=60  D_l=[12, 24, 60, 120]  no cubiertos por busqueda_mixta=[24, 120]  fraccion de m afectados=30/60
+l=7: lcm(1..l-1)=60  D_l=[12, 24, 36, 48, 60, 72, 120, 144, 180, 240, 360, 720]  no cubiertos por busqueda_mixta=[24, 36, 48, 72, 120, 144, 180, 240, 360, 720]  fraccion de m afectados=50/60
+l=8: lcm(1..l-1)=420  D_l=[48, 144, 240, 336, 720, 1008, 1680, 5040]  no cubiertos por busqueda_mixta=[48, 144, 240, 336, 720, 1008, 1680, 5040]  fraccion de m afectados=420/420
+ventana de busqueda_mixta: fallos (l<=8, m<2e5): [] 0
+(k,l)=(6,5) n<=20000, todos los divisores de (l-1)!: soluciones=[]
+(k,l)=(7,5) n<=20000, todos los divisores de (l-1)!: soluciones=[]
+(k,l)=(7,6) n<=20000, todos los divisores de (l-1)!: soluciones=[]
+(k,l)=(8,5) n<=20000, todos los divisores de (l-1)!: soluciones=[]
+(k,l)=(8,6) n<=20000, todos los divisores de (l-1)!: soluciones=[]
+(k,l)=(8,7) n<=20000, todos los divisores de (l-1)!: soluciones=[]

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Equal least common multiples of blocks of consecutive integers of different lengths: code and data"
+authors:
+  - name: "Pachi Boente"
+version: "v3"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/Boente-cyber/erdos677-mixed-lengths"
+keywords: ["Erdős problem 677", "least common multiple", "elliptic curves", "integral points", "elliptic logarithms"]

@@ -1,0 +1,141 @@
+Sage passagemath version 10.8.15, Release Date: 2026-11-29 | PARI (2, 19, 1) | Python 3.13.18
+
+(3,2) D=1: y^2 = 4*x^3 + 12*x^2 + 8*x + 1
+  Weierstrass [0, 12, 0, 32, 16]  minimal [0, 0, 1, -1, 0]  N=37  torsion=1  rank=1  sat.index=1
+  generators [['-4', '-4']]
+  integral X (y>=0): [-8, -4, -3, 0, 4, 20]
+  x=X/A integral: [-2, -1, 0, 1, 5]
+  bounds: starting search of remaining points using coefficient bound 10 and |x| bound 3.01825497350444e12
+
+(3,2) D=2: y^2 = 2*x^3 + 6*x^2 + 4*x + 1
+  Weierstrass [0, 6, 0, 8, 4]  minimal [0, 0, 0, -4, 4]  N=88  torsion=1  rank=1  sat.index=1
+  generators [['0', '-2']]
+  integral X (y>=0): [-4, -2, -1, 0, 4, 6, 308]
+  x=X/A integral: [-2, -1, 0, 2, 3, 154]
+  bounds: starting search of remaining points using coefficient bound 22 and |x| bound 2.58269670068880e11
+
+(4,2) D=2: y^2 = 32*x^3 + 40*x^2 - 16*x - 20
+  Weierstrass [0, 40, 0, -512, -20480]  minimal [0, 1, 0, -65, -161]  N=1088  torsion=2  rank=2  sat.index=1
+  generators [['-36', '56'], ['-32', '64']]
+  integral X (y>=0): [-40, -36, -32, -24, -23, 24, 28, 32, 96, 129, 160, 232, 928, 2408, 6624]
+  x=X/A integral: [-1, 1, 3, 5, 29, 207]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 4.03067620134361e31
+
+(4,2) D=6: y^2 = 96*x^3 + 120*x^2 + 48*x + 60
+  Weierstrass [0, 120, 0, 4608, 552960]  minimal [0, 0, 0, -12, 7760]  N=6336  torsion=2  rank=2  sat.index=1
+  generators [['-96', '576'], ['-84', '648']]
+  integral X (y>=0): [-120, -119, -96, -84, -56, -32, 12, 24, 96, 136, 177, 408, 672, 1056, 10464, 18888]
+  x=X/A integral: [-1, 1, 7, 11, 109]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 1.82436502785921e25
+
+(4,3) D=2,D'=1: y^2 = 2*x^3 + 6*x^2 + 4*x + 1
+  Weierstrass [0, 6, 0, 8, 4]  minimal [0, 0, 0, -4, 4]  N=88  torsion=1  rank=1  sat.index=1
+  generators [['0', '-2']]
+  integral X (y>=0): [-4, -2, -1, 0, 4, 6, 308]
+  x=X/A integral: [-2, -1, 0, 2, 3, 154]
+  bounds: starting search of remaining points using coefficient bound 22 and |x| bound 2.58269670068880e11
+
+(4,3) D=2,D'=2: y^2 = x^3 + 3*x^2 + 2*x + 1
+  Weierstrass [0, 3, 0, 2, 1]  minimal [0, 0, 0, -1, 1]  N=92  torsion=1  rank=1  sat.index=1
+  generators [['0', '1']]
+  integral X (y>=0): [-2, -1, 0, 2, 4, 55]
+  x=X/A integral: [-2, -1, 0, 2, 4, 55]
+  bounds: starting search of remaining points using coefficient bound 19 and |x| bound 1.27440496201536e10
+
+(4,3) D=6,D'=1: y^2 = 6*x^3 + 18*x^2 + 12*x + 1
+  Weierstrass [0, 18, 0, 72, 36]  minimal [0, 0, 0, -36, 36]  N=8424  torsion=1  rank=2  sat.index=1
+  generators [['-8', '10'], ['-6', '-6']]
+  integral X (y>=0): [-12, -8, -6, -5, 0, 3, 4, 18, 42, 60, 2184]
+  x=X/A integral: [-2, -1, 0, 3, 7, 10, 364]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 1.14798920345967e39
+
+(4,3) D=6,D'=2: y^2 = 3*x^3 + 9*x^2 + 6*x + 1
+  Weierstrass [0, 9, 0, 18, 9]  minimal [0, 0, 0, -9, 9]  N=324  torsion=3  rank=1  sat.index=1
+  generators [['-6', '3']]
+  integral X (y>=0): [-6, -3, -2, 0, 4, 12]
+  x=X/A integral: [-2, -1, 0, 4]
+  bounds: starting search of remaining points using coefficient bound 4 and |x| bound 1.05813320467191e14
+
+(6,2) D=12: y^2 = 48*x^3 + 480*x^2 + 1152*x + 144
+  Weierstrass [0, 480, 0, 55296, 331776]  minimal [0, 0, 0, -84, -79]  N=36252  torsion=1  rank=2  sat.index=1
+  generators [['-288', '576'], ['-192', '576']]
+  integral X (y>=0): [-288, -252, -192, -176, 0, 144, 160, 672, 1824, 6433, 364032]
+  x=X/A integral: [-6, -4, 0, 3, 14, 38, 7584]
+  bounds: starting search of remaining points using coefficient bound 6 and |x| bound 6.12588234266200e34
+
+(6,2) D=24: y^2 = 96*x^3 + 960*x^2 + 2304*x + 576
+  Weierstrass [0, 960, 0, 221184, 5308416]  minimal [0, 0, 1, -21, 0]  N=2439  torsion=1  rank=2  sat.index=1
+  generators [['-576', '2304'], ['-560', '2624']]
+  integral X (y>=0): [-576, -560, -432, -384, -320, 0, 36, 64, 576, 768, 1344, 1881, 11520, 27904, 95040]
+  x=X/A integral: [-6, -4, 0, 6, 8, 14, 120, 990]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 2.12949626444446e37
+
+(6,2) D=60: y^2 = 240*x^3 + 2400*x^2 + 5760*x + 3600
+  Weierstrass [0, 2400, 0, 1382400, 207360000]  minimal [0, 0, 0, -2100, 30625]  N=44100  torsion=2  rank=2  sat.index=1
+  generators [['-1440', '14400'], ['0', '-14400']]
+  integral X (y>=0): [-1584, -1500, -1440, -960, -800, -576, -560, -540, -240, -224, -135, -96, 0, 1056, 1440, 1969, 2560, 3600, 7329, 24960, 61200, 203040]
+  x=X/A integral: [-6, -4, -1, 0, 6, 15, 104, 255, 846]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 8.10455079343824e64
+
+(6,2) D=120: y^2 = 480*x^3 + 4800*x^2 + 11520*x + 14400
+  Weierstrass [0, 4800, 0, 5529600, 3317760000]  minimal [0, 0, 1, -525, 10156]  N=232425  torsion=1  rank=3  sat.index=1
+  generators [['-3456', '16128'], ['-3200', '44800'], ['-2880', '57600']]
+  integral X (y>=0): [-3456, -3420, -3200, -2880, -2496, -1920, -1584, -1575, -1280, -1200, -704, -576, -320, 0, 420, 720, 1305, 1536, 2880, 3456, 6720, 14400, 17920, 24000, 42880, 58500, 97920, 103680, 361296, 1207680, 129298000]
+  x=X/A integral: [-6, -4, 0, 6, 14, 30, 50, 204, 216, 2516]
+  bounds: starting search of remaining points using coefficient bound 9 and |x| bound 6.93781790297094e58
+
+(6,4) D=12,D'=2: y^2 = 24*x^3 + 240*x^2 + 576*x + 144
+  Weierstrass [0, 240, 0, 13824, 82944]  minimal [0, 0, 1, -21, 0]  N=2439  torsion=1  rank=2  sat.index=1
+  generators [['-144', '288'], ['-140', '328']]
+  integral X (y>=0): [-144, -140, -108, -96, -80, 0, 9, 16, 144, 192, 336, 2880, 6976, 23760]
+  x=X/A integral: [-6, -4, 0, 6, 8, 14, 120, 990]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 1.33093516527780e36
+
+(6,4) D=12,D'=6: y^2 = 72*x^3 + 720*x^2 + 1728*x + 144
+  Weierstrass [0, 720, 0, 124416, 746496]  minimal [0, -1, 1, -2, 0]  N=709  torsion=1  rank=2  sat.index=1
+  generators [['-396', '1512'], ['-288', '-864']]
+  integral X (y>=0): [-432, -396, -351, -320, -288, -272, 0, 144, 432, 448, 1440, 4464, 4788, 4374864]
+  x=X/A integral: [-6, -4, 0, 2, 6, 20, 62, 60762]
+  bounds: starting search of remaining points using coefficient bound 6 and |x| bound 8.29471604830343e27
+
+(6,4) D=24,D'=2: y^2 = 48*x^3 + 480*x^2 + 1152*x + 576
+  Weierstrass [0, 480, 0, 55296, 1327104]  minimal [0, 0, 0, -84, 164]  N=3384  torsion=1  rank=2  sat.index=1
+  generators [['-288', '1152'], ['0', '-1152']]
+  integral X (y>=0): [-320, -288, -252, -192, -144, -135, -128, -32, 0, 96, 132, 240, 576, 1152, 1728, 4960, 11248, 46816]
+  x=X/A integral: [-6, -4, -3, 0, 2, 5, 12, 24, 36]
+  bounds: starting search of remaining points using coefficient bound 10 and |x| bound 6.10989510300556e78
+
+(6,4) D=24,D'=6: y^2 = 144*x^3 + 1440*x^2 + 3456*x + 576
+  Weierstrass [0, 1440, 0, 497664, 11943936]  minimal [0, 1, 0, -9, -5]  N=1576  torsion=1  rank=2  sat.index=1
+  generators [['-720', '5184'], ['-576', '-3456']]
+  integral X (y>=0): [-896, -864, -720, -576, -540, -512, 0, 4, 288, 576, 1584, 3456, 3744, 25920, 3231360]
+  x=X/A integral: [-6, -5, -4, 0, 2, 4, 11, 24, 26, 180, 22440]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 2.83870842402653e36
+
+(6,4) D=60,D'=2: y^2 = 120*x^3 + 1200*x^2 + 2880*x + 3600
+  Weierstrass [0, 1200, 0, 345600, 51840000]  minimal [0, 0, 1, -525, 10156]  N=232425  torsion=1  rank=3  sat.index=1
+  generators [['-864', '2016'], ['-800', '5600'], ['-720', '7200']]
+  integral X (y>=0): [-864, -855, -800, -720, -624, -480, -396, -320, -300, -176, -144, -80, 0, 105, 180, 384, 720, 864, 1680, 3600, 4480, 6000, 10720, 14625, 24480, 25920, 90324, 301920, 32324500]
+  x=X/A integral: [-6, -4, 0, 6, 14, 30, 50, 204, 216, 2516]
+  bounds: starting search of remaining points using coefficient bound 9 and |x| bound 4.33613618935681e57
+
+(6,4) D=60,D'=6: y^2 = 360*x^3 + 3600*x^2 + 8640*x + 3600
+  Weierstrass [0, 3600, 0, 3110400, 466560000]  minimal [0, 1, 1, -58, 44]  N=17525  torsion=1  rank=2  sat.index=1
+  generators [['-2160', '21600'], ['-1440', '21600']]
+  integral X (y>=0): [-2160, -1440, -1260, -1040, -144, 0, 289, 1584, 2016, 3600, 43200, 499744]
+  x=X/A integral: [-6, -4, 0, 10, 120]
+  bounds: starting search of remaining points using coefficient bound 7 and |x| bound 4.52877690152091e51
+
+(6,4) D=120,D'=2: y^2 = 240*x^3 + 2400*x^2 + 5760*x + 14400
+  Weierstrass [0, 2400, 0, 1382400, 829440000]  minimal [0, 0, 0, -2100, 182500]  N=2838600  torsion=1  rank=2  sat.index=1
+  generators [['-1440', '28800'], ['0', '28800']]
+  integral X (y>=0): [-1824, -1440, -960, -416, 0, 624, 640, 2160, 13860, 14400, 45531840]
+  x=X/A integral: [-6, -4, 0, 9, 60, 189716]
+  bounds: starting search of remaining points using coefficient bound 8 and |x| bound 4.13107188300323e41
+
+(6,4) D=120,D'=6: y^2 = 720*x^3 + 7200*x^2 + 17280*x + 14400
+  Weierstrass [0, 7200, 0, 12441600, 7464960000]  minimal [0, -1, 0, -233, 1837]  N=26200  torsion=1  rank=2  sat.index=1
+  generators [['-4320', '86400'], ['-2880', '86400']]
+  integral X (y>=0): [-4320, -3996, -3200, -2880, -2016, -1820, -1280, -864, -720, 0, 2736, 3105, 14400, 25920, 312480]
+  x=X/A integral: [-6, -4, -1, 0, 20, 36, 434]
+  bounds: starting search of remaining points using coefficient bound 9 and |x| bound 1.75624689643173e29

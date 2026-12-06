@@ -1,0 +1,5 @@
+(no disjunta) M(0,5)=M(2,3)=60
+(no disjunta) M(0,5)=M(3,3)=60
+(no disjunta) M(1,5)=M(2,3)=60
+(no disjunta) M(1,5)=M(3,3)=60
+fin k=5 l=3 n en [0,30000000] hits=4

@@ -1,0 +1,8 @@
+D=12 D'=1: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -252, 1620) N=42264 rango mwrank=3 ellrank=[3,3] torsion=1
+D=12 D'=2: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 1, -63, 344) N=86895 rango mwrank=3 ellrank=[3,3] torsion=1
+D=24 D'=1: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -63, 162) N=360 rango mwrank=1 ellrank=[1,1] torsion=4
+D=24 D'=2: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -252, 1620) N=42264 rango mwrank=3 ellrank=[3,3] torsion=1
+D=60 D'=1: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -6300, 234900) N=120893400 rango mwrank=4 ellrank=[4,4] torsion=1
+D=60 D'=2: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 1, -1575, 20756) N=31571325 rango mwrank=4 ellrank=[4,4] torsion=1
+D=120 D'=1: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -1575, 52650) N=14621400 rango mwrank=4 ellrank=[4,4] torsion=1
+D=120 D'=2: lisa=True puntos afines racionales triviales=9 D/D' cubo=False Jacobiano minimal (0, 0, 0, -6300, 234900) N=120893400 rango mwrank=4 ellrank=[4,4] torsion=1

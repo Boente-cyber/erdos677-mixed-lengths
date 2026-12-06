@@ -1,0 +1,20 @@
+(3,2) D=1 ovalo xi en [-8.43,-2.92] (6 enteros): [-8, -4, -3]; integral_points de Sage: [-8, -4, -3]; coinciden: True
+(3,2) D=2 una componente real: sin ovalo
+(4,2) D=2 ovalo xi en [-40.00,-22.63] (18 enteros): [-40, -36, -32, -24, -23]; integral_points de Sage: [-40, -36, -32, -24, -23]; coinciden: True
+(4,2) D=6 una componente real: sin ovalo
+(4,3) D=2,D'=1 una componente real: sin ovalo
+(4,3) D=2,D'=2 una componente real: sin ovalo
+(4,3) D=6,D'=1 ovalo xi en [-12.45,-4.97] (8 enteros): [-12, -8, -6, -5]; integral_points de Sage: [-12, -8, -6, -5]; coinciden: True
+(4,3) D=6,D'=2 ovalo xi en [-6.41,-1.82] (5 enteros): [-6, -3, -2]; integral_points de Sage: [-6, -3, -2]; coinciden: True
+(6,2) D=12 ovalo xi en [-298.44,-175.21] (123 enteros): [-288, -252, -192, -176]; integral_points de Sage: [-288, -252, -192, -176]; coinciden: True
+(6,2) D=24 ovalo xi en [-613.67,-319.24] (294 enteros): [-576, -560, -432, -384, -320]; integral_points de Sage: [-576, -560, -432, -384, -320]; coinciden: True
+(6,2) D=60 ovalo xi en [-1629.91,-530.09] (1099 enteros): [-1584, -1500, -1440, -960, -800, -576, -560, -540]; integral_points de Sage: [-1584, -1500, -1440, -960, -800, -576, -560, -540]; coinciden: True
+(6,2) D=120 una componente real: sin ovalo
+(6,4) D=12,D'=2 ovalo xi en [-153.42,-79.81] (74 enteros): [-144, -140, -108, -96, -80]; integral_points de Sage: [-144, -140, -108, -96, -80]; coinciden: True
+(6,4) D=12,D'=6 ovalo xi en [-442.88,-270.90] (172 enteros): [-432, -396, -351, -320, -288, -272]; integral_points de Sage: [-432, -396, -351, -320, -288, -272]; coinciden: True
+(6,4) D=24,D'=2 ovalo xi en [-320.30,-127.11] (193 enteros): [-320, -288, -252, -192, -144, -135, -128]; integral_points de Sage: [-320, -288, -252, -192, -144, -135, -128]; coinciden: True
+(6,4) D=24,D'=6 ovalo xi en [-904.24,-509.85] (395 enteros): [-896, -864, -720, -576, -540, -512]; integral_points de Sage: [-896, -864, -720, -576, -540, -512]; coinciden: True
+(6,4) D=60,D'=2 una componente real: sin ovalo
+(6,4) D=60,D'=6 ovalo xi en [-2371.27,-1039.43] (1332 enteros): [-2160, -1440, -1260, -1040]; integral_points de Sage: [-2160, -1440, -1260, -1040]; coinciden: True
+(6,4) D=120,D'=2 una componente real: sin ovalo
+(6,4) D=120,D'=6 una componente real: sin ovalo

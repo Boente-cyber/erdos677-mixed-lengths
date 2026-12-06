@@ -1,0 +1,224 @@
+q0 = exp(-pi*sqrt3) en [4.3334205099831292192217089832644197256...; j(i*sqrt(3)/2) < 2309.57771647227; c0 = j(i*sqrt3/2) - 1/q0 < 2078.81312815312
+
+=== (3,2) D=1: modelo [a2,a4,a6] = [12,32,16]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 1, |T| = 1, g = 1; generadores [(-4, -4)]; base usada [(0, -4)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 2.70066820412684;  -8.31513666098065 <= hhat - h(xi) <= 7.54133640825367
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 1.210e-04; lambda_min(centro) = 0.204461; cota certificada lambda* = 0.202295; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 0.346574, 0.20118, 0.225925, 0.209678, 0.205612]  vs  P1.height() = 0.204446; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 121; puntos enteros de E^0 con xi <= X1 tienen N <= 7
+  David: k = 2, h = 11.6136, |j| = 2.9890e+03, Im tau <= Y = 1.3577, 3pi|u|^2/(|w1|^2 Im tau) <= 91.126, (3/2) max hhat(P_i) <= 0.3069, log V = 91.126, C = 10^41.55, log B <= 91.819 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^27  (y N0 > 7)
+
+=== (3,2) D=2: modelo [a2,a4,a6] = [6,8,4]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 1, |T| = 1, g = 1; generadores [(0, -2)]; base usada [(0, -2)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 2.00752102356689;  -6.81331776976743 <= hhat - h(xi) <= 6.15504204713378
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 9.894e-05; lambda_min(centro) = 0.040249; cota certificada lambda* = 0.039748; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 0.173287, 0.0, 0.042313, 0.037703, 0.039566]  vs  P1.height() = 0.040264; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 37; puntos enteros de E^0 con xi <= X1 tienen N <= 15
+  David: k = 2, h = 10.2273, |j| = 2.5135e+03, Im tau <= Y = 1.3420, 3pi|u|^2/(|w1|^2 Im tau) <= 89.283, (3/2) max hhat(P_i) <= 0.0605, log V = 89.283, C = 10^41.55, log B <= 89.976 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^27  (y N0 > 15)
+
+=== (4,2) D=2: modelo [a2,a4,a6] = [40,-512,-20480]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 2, g = 2; generadores [(-36, 56), (-32, 64)]; base usada [(96, -1088), (32, 192)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 4.34753019893041;  -11.7873022675285 <= hhat - h(xi) <= 10.8350603978608
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 4.400e-04; lambda_min(centro) = 0.426972; cota certificada lambda* = 0.422263; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [4.564348, 0.794513, 0.476569, 0.47665, 0.477311, 0.48004]  vs  P1.height() = 0.480233; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 42065; puntos enteros de E^0 con xi <= X1 tienen N <= 7
+  David: k = 3, h = 13.7774, |j| = 3.2567e+03, Im tau <= Y = 1.3659, 3pi|u|^2/(|w1|^2 Im tau) <= 92.097, (3/2) max hhat(P_i) <= 1.7881, log V = 92.097, C = 10^69.80, log B <= 94.177 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 7)
+
+=== (4,2) D=6: modelo [a2,a4,a6] = [120,4608,552960]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 2, g = 2; generadores [(-96, 576), (-84, 648)]; base usada [(96, -1728), (-96, -576)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 2  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 4.88265187817529;  -12.2940550165950 <= hhat - h(xi) <= 11.9053037563506
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 4.707e-04; lambda_min(centro) = 0.597184; cota certificada lambda* = 0.590742; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [4.564348, 1.006338, 0.515024, 0.685804, 0.688618, 0.687375]  vs  P1.height() = 0.690282; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 1115377; puntos enteros de E^0 con xi <= X1 tienen N <= 6
+  David: k = 3, h = 14.5019, |j| = 7.3462e-03, Im tau <= Y = 1.2159, 3pi|u|^2/(|w1|^2 Im tau) <= 75.237, (3/2) max hhat(P_i) <= 1.2657, log V = 75.237, C = 10^69.80, log B <= 77.316 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 6)
+
+=== (4,3) D=2,D'=1: modelo [a2,a4,a6] = [6,8,4]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 1, |T| = 1, g = 1; generadores [(0, -2)]; base usada [(0, -2)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 2.00752102356689;  -6.81331776976743 <= hhat - h(xi) <= 6.15504204713378
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 9.894e-05; lambda_min(centro) = 0.040249; cota certificada lambda* = 0.039748; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 0.173287, 0.0, 0.042313, 0.037703, 0.039566]  vs  P1.height() = 0.040264; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 37; puntos enteros de E^0 con xi <= X1 tienen N <= 15
+  David: k = 2, h = 10.2273, |j| = 2.5135e+03, Im tau <= Y = 1.3420, 3pi|u|^2/(|w1|^2 Im tau) <= 89.283, (3/2) max hhat(P_i) <= 0.0605, log V = 89.283, C = 10^41.55, log B <= 89.976 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^27  (y N0 > 15)
+
+=== (4,3) D=2,D'=2: modelo [a2,a4,a6] = [3,2,1]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 1, |T| = 1, g = 1; generadores [(0, 1)]; base usada [(0, 1)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 1.31437384300695;  -5.31149887855422 <= hhat - h(xi) <= 4.76874768601389
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 7.691e-05; lambda_min(centro) = 0.049808; cota certificada lambda* = 0.049233; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 0.173287, 0.043322, 0.050295, 0.052074, 0.050256]  vs  P1.height() = 0.049808; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 13; puntos enteros de E^0 con xi <= X1 tienen N <= 12
+  David: k = 2, h = 8.8410, |j| = 3.0052e+02, Im tau <= Y = 1.2374, 3pi|u|^2/(|w1|^2 Im tau) <= 77.532, (3/2) max hhat(P_i) <= 0.0748, log V = 77.532, C = 10^41.55, log B <= 78.225 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^27  (y N0 > 12)
+
+=== (4,3) D=6,D'=1: modelo [a2,a4,a6] = [18,72,36]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-8, 10), (-6, -6)]; base usada [(0, -6), (4, -26)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 3.10613331223500;  -9.01054234710365 <= hhat - h(xi) <= 8.35226662447000
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 3.377e-04; lambda_min(centro) = 0.423223; cota certificada lambda* = 0.418653; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 0.722593, 0.372402, 0.453391, 0.454206, 0.459756]  vs  P1.height() = 0.459280; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 253; puntos enteros de E^0 con xi <= X1 tienen N <= 5
+  David: k = 3, h = 10.2273, |j| = 2.1268e+03, Im tau <= Y = 1.3280, 3pi|u|^2/(|w1|^2 Im tau) <= 87.655, (3/2) max hhat(P_i) <= 2.4242, log V = 87.655, C = 10^69.80, log B <= 89.042 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 5)
+
+=== (4,3) D=6,D'=2: modelo [a2,a4,a6] = [9,18,9]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 1, |T| = 3, g = 3; generadores [(-6, 3)]; base usada [(12, -57)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 3  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 2.41298613167505;  -7.50872345589043 <= hhat - h(xi) <= 6.96597226335011
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 1.104e-04; lambda_min(centro) = 1.550495; cota certificada lambda* = 1.534880; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [2.484907, 1.502817, 1.568917, 1.567994, 1.553928, 1.550329]  vs  P1.height() = 1.550498; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 73; puntos enteros de E^0 con xi <= X1 tienen N <= 2
+  David: k = 2, h = 8.8410, |j| = 6.9120e+03, Im tau <= Y = 1.4489, 3pi|u|^2/(|w1|^2 Im tau) <= 102.273, (3/2) max hhat(P_i) <= 2.3259, log V = 102.273, C = 10^41.55, log B <= 104.065 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^26  (y N0 > 2)
+
+=== (6,2) D=12: modelo [a2,a4,a6] = [480,55296,331776]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-288, 576), (-192, 576)]; base usada [(0, -576), (144, -4608)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 6.34595931145458;  -15.9330678708263 <= hhat - h(xi) <= 14.8319186229092
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 5.984e-04; lambda_min(centro) = 0.819478; cota certificada lambda* = 0.810684; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.877197, 0.993913, 0.815017, 0.835604, 0.825999]  vs  P1.height() = 0.823825; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 775105; puntos enteros de E^0 con xi <= X1 tienen N <= 5
+  David: k = 3, h = 15.5418, |j| = 1.8602e+03, Im tau <= Y = 1.3176, 3pi|u|^2/(|w1|^2 Im tau) <= 86.455, (3/2) max hhat(P_i) <= 2.6684, log V = 86.455, C = 10^69.80, log B <= 87.842 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 5)
+
+=== (6,2) D=24: modelo [a2,a4,a6] = [960,221184,5308416]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-576, 2304), (-560, 2624)]; base usada [(0, -2304), (576, -25344)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 7.03910649201452;  -17.2038377018528 <= hhat - h(xi) <= 16.2182129840290
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 6.501e-04; lambda_min(centro) = 0.555092; cota certificada lambda* = 0.548891; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.800851, 0.728123, 0.591938, 0.57094, 0.558956]  vs  P1.height() = 0.558777; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 11061121; puntos enteros de E^0 con xi <= X1 tienen N <= 7
+  David: k = 3, h = 14.1555, |j| = 1.7281e+03, Im tau <= Y = 1.3122, 3pi|u|^2/(|w1|^2 Im tau) <= 85.834, (3/2) max hhat(P_i) <= 2.1001, log V = 85.834, C = 10^69.80, log B <= 87.220 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 7)
+
+=== (6,2) D=60: modelo [a2,a4,a6] = [2400,1382400,207360000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 2, g = 2; generadores [(-1440, 14400), (0, -14400)]; base usada [(0, -14400), (3600, -288000)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 2  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 7.95539722388868;  -18.6654661584306 <= hhat - h(xi) <= 18.0507944477774
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 7.142e-04; lambda_min(centro) = 0.586954; cota certificada lambda* = 0.580370; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.141087, 0.663625, 0.618686, 0.598124, 0.587133]  vs  P1.height() = 0.586934; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 417489601; puntos enteros de E^0 con xi <= X1 tienen N <= 8
+  David: k = 3, h = 20.0336, |j| = 5.4613e+03, Im tau <= Y = 1.4209, 3pi|u|^2/(|w1|^2 Im tau) <= 98.775, (3/2) max hhat(P_i) <= 4.0050, log V = 98.775, C = 10^69.80, log B <= 100.854 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^43  (y N0 > 8)
+
+=== (6,2) D=120: modelo [a2,a4,a6] = [4800,5529600,3317760000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 3, |T| = 1, g = 1; generadores [(-3456, 16128), (-3200, 44800), (-2880, 57600)]; base usada [(0, -57600), (-2880, 57600), (2880, -288000)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 8.64854440444862;  -20.4227135267210 <= hhat - h(xi) <= 19.4370888088972
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 1.235e-03; lambda_min(centro) = 0.421789; cota certificada lambda* = 0.416336; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.955611, 0.741958, 0.705913, 0.652871, 0.646858]  vs  P1.height() = 0.642633; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 6646588801; puntos enteros de E^0 con xi <= X1 tienen N <= 10
+  David: k = 4, h = 23.0888, |j| = 4.5335e+02, Im tau <= Y = 1.2473, 3pi|u|^2/(|w1|^2 Im tau) <= 78.603, (3/2) max hhat(P_i) <= 2.1108, log V = 78.603, C = 10^105.86, log B <= 80.395 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^62  (y N0 > 10)
+
+=== (6,4) D=12,D'=2: modelo [a2,a4,a6] = [240,13824,82944]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-144, 288), (-140, 328)]; base usada [(0, -288), (144, -3168)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 5.65281213089463;  -14.4312489796130 <= hhat - h(xi) <= 13.4456242617893
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 5.422e-04; lambda_min(centro) = 0.555070; cota certificada lambda* = 0.548977; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.454278, 0.64148, 0.570277, 0.565525, 0.557602]  vs  P1.height() = 0.558777; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 194017; puntos enteros de E^0 con xi <= X1 tienen N <= 6
+  David: k = 3, h = 14.1555, |j| = 1.7281e+03, Im tau <= Y = 1.3122, 3pi|u|^2/(|w1|^2 Im tau) <= 85.834, (3/2) max hhat(P_i) <= 2.1000, log V = 85.834, C = 10^69.80, log B <= 87.220 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 6)
+
+=== (6,4) D=12,D'=6: modelo [a2,a4,a6] = [720,124416,746496]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-396, 1512), (-288, -864)]; base usada [(0, -864), (144, -6048)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 6.75142441956274;  -16.6284735569493 <= hhat - h(xi) <= 15.6428488391255
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 6.277e-04; lambda_min(centro) = 0.781284; cota certificada lambda* = 0.772844; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 2.10095, 1.168323, 0.930454, 0.89206, 0.88029]  vs  P1.height() = 0.877427; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 1743265; puntos enteros de E^0 con xi <= X1 tienen N <= 6
+  David: k = 3, h = 15.5839, |j| = 1.9816e+03, Im tau <= Y = 1.3224, 3pi|u|^2/(|w1|^2 Im tau) <= 87.010, (3/2) max hhat(P_i) <= 1.8429, log V = 87.010, C = 10^69.80, log B <= 88.397 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 6)
+
+=== (6,4) D=24,D'=2: modelo [a2,a4,a6] = [480,55296,1327104]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-288, 1152), (0, -1152)]; base usada [(0, -1152), (-32, 128)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 6.34595931145458;  -15.7020188106396 <= hhat - h(xi) <= 14.8319186229092
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 5.939e-04; lambda_min(centro) = 0.270186; cota certificada lambda* = 0.266890; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.141087, 0.350363, 0.304591, 0.282869, 0.28238]  vs  P1.height() = 0.284084; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 2765761; puntos enteros de E^0 con xi <= X1 tienen N <= 10
+  David: k = 3, h = 14.8039, |j| = 2.4910e+03, Im tau <= Y = 1.3412, 3pi|u|^2/(|w1|^2 Im tau) <= 89.192, (3/2) max hhat(P_i) <= 2.4655, log V = 89.192, C = 10^69.80, log B <= 90.578 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^43  (y N0 > 10)
+
+=== (6,4) D=24,D'=6: modelo [a2,a4,a6] = [1440,497664,11943936]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-720, 5184), (-576, -3456)]; base usada [(0, -3456), (288, 17280)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 7.44457160012269;  -17.8992433879758 <= hhat - h(xi) <= 17.0291432002454
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 6.794e-04; lambda_min(centro) = 0.550308; cota certificada lambda* = 0.544125; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 2.056977, 0.947186, 0.689082, 0.692119, 0.685682]  vs  P1.height() = 0.683538; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 24886081; puntos enteros de E^0 con xi <= X1 tienen N <= 7
+  David: k = 3, h = 16.9511, |j| = 1.7829e+03, Im tau <= Y = 1.3144, 3pi|u|^2/(|w1|^2 Im tau) <= 86.094, (3/2) max hhat(P_i) <= 1.8228, log V = 86.094, C = 10^69.80, log B <= 87.480 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^42  (y N0 > 7)
+
+=== (6,4) D=60,D'=2: modelo [a2,a4,a6] = [1200,345600,51840000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 3, |T| = 1, g = 1; generadores [(-864, 2016), (-800, 5600), (-720, 7200)]; base usada [(0, -7200), (-720, 7200), (720, -36000)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 7.26225004332873;  -17.6501248044812 <= hhat - h(xi) <= 16.6645000866575
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 1.063e-03; lambda_min(centro) = 0.421757; cota certificada lambda* = 0.416476; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.609038, 0.655315, 0.684252, 0.647455, 0.645504]  vs  P1.height() = 0.642633; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 104373601; puntos enteros de E^0 con xi <= X1 tienen N <= 9
+  David: k = 4, h = 18.9299, |j| = 4.5335e+02, Im tau <= Y = 1.2473, 3pi|u|^2/(|w1|^2 Im tau) <= 78.603, (3/2) max hhat(P_i) <= 2.1107, log V = 78.603, C = 10^105.86, log B <= 80.395 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^62  (y N0 > 9)
+
+=== (6,4) D=60,D'=6: modelo [a2,a4,a6] = [3600,3110400,466560000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-2160, 21600), (-1440, 21600)]; base usada [(0, -21600), (3600, -324000)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 2; [E(Q):E(Q)∩E^0] = 2; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 8.36086233199684;  -19.8473493818175 <= hhat - h(xi) <= 18.8617246639937
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 7.529e-04; lambda_min(centro) = 0.729240; cota certificada lambda* = 0.721194; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.841927, 0.951792, 0.849956, 0.79165, 0.776547]  vs  P1.height() = 0.773546; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 939348001; puntos enteros de E^0 con xi <= X1 tienen N <= 7
+  David: k = 3, h = 20.4492, |j| = 2.0042e+03, Im tau <= Y = 1.3233, 3pi|u|^2/(|w1|^2 Im tau) <= 87.112, (3/2) max hhat(P_i) <= 2.9682, log V = 87.112, C = 10^69.80, log B <= 88.498 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^43  (y N0 > 7)
+
+=== (6,4) D=120,D'=2: modelo [a2,a4,a6] = [2400,1382400,829440000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-1440, 28800), (0, 28800)]; base usada [(0, 28800), (-1440, -28800)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 7.95539722388868;  -18.9208946355078 <= hhat - h(xi) <= 18.0507944477774
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 7.191e-04; lambda_min(centro) = 0.457717; cota certificada lambda* = 0.452420; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [0.0, 1.877197, 0.888491, 0.736128, 0.71792, 0.723903]  vs  P1.height() = 0.723876; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 1661649601; puntos enteros de E^0 con xi <= X1 tienen N <= 9
+  David: k = 3, h = 21.8186, |j| = 7.4241e+01, Im tau <= Y = 1.2215, 3pi|u|^2/(|w1|^2 Im tau) <= 75.829, (3/2) max hhat(P_i) <= 1.4042, log V = 75.829, C = 10^69.80, log B <= 77.216 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^43  (y N0 > 9)
+
+=== (6,4) D=120,D'=6: modelo [a2,a4,a6] = [7200,12441600,7464960000]  (eta^2 = xi^3 + a2 xi^2 + a4 xi + a6)
+  r = 2, |T| = 1, g = 1; generadores [(-4320, 86400), (-2880, 86400)]; base usada [(-2880, 86400), (0, 86400)]
+  comprobado exactamente: base en E^0(R); base = C*gens + torsion con |det C| = 1; [E(Q):E(Q)∩E^0] = 1; |T∩E^0| = 1  =>  E(Q)∩E^0(R) = <base> + (T∩E^0)
+  Silverman: mu(E) <= 9.05400951255679;  -21.1181192128440 <= hhat - h(xi) <= 20.2480190251136
+  matriz de alturas: n = 8 duplicaciones, radio Frobenius <= 8.046e-04; lambda_min(centro) = 0.457959; cota certificada lambda* = 0.452574; la matriz de Sage (1000 bits) cae en la caja: True
+  normalizacion: h(xi(mP1))/m^2, m=1..32: [7.965546, 1.690393, 0.82691, 0.553692, 0.499561, 0.505468]  vs  P1.height() = 0.503516; hhat(3P1)/hhat(P1) = 9.000000
+  X1 = 14954817601; puntos enteros de E^0 con xi <= X1 tienen N <= 9
+  David: k = 3, h = 23.7684, |j| = 2.6812e+03, Im tau <= Y = 1.3477, 3pi|u|^2/(|w1|^2 Im tau) <= 89.951, (3/2) max hhat(P_i) <= 0.7885, log V = 89.951, C = 10^69.80, log B <= 91.337 + log N
+  RESULTADO: todo punto entero P = sum n_i P_i + T en E^0(R) tiene N = max|n_i| < N0 = 10^43  (y N0 > 9)
+
+RESUMEN  (par, D, rango, g, lambda*, log V, exponente d con N < 10^d)
+  (3,2) D=1          r=1 g=1 lambda*=0.202295 logV=91.13  N0=10^27
+  (3,2) D=2          r=1 g=1 lambda*=0.039748 logV=89.28  N0=10^27
+  (4,2) D=2          r=2 g=2 lambda*=0.422263 logV=92.10  N0=10^42
+  (4,2) D=6          r=2 g=2 lambda*=0.590742 logV=75.24  N0=10^42
+  (4,3) D=2,D'=1     r=1 g=1 lambda*=0.039748 logV=89.28  N0=10^27
+  (4,3) D=2,D'=2     r=1 g=1 lambda*=0.049233 logV=77.53  N0=10^27
+  (4,3) D=6,D'=1     r=2 g=1 lambda*=0.418653 logV=87.66  N0=10^42
+  (4,3) D=6,D'=2     r=1 g=3 lambda*=1.534880 logV=102.27  N0=10^26
+  (6,2) D=12         r=2 g=1 lambda*=0.810684 logV=86.46  N0=10^42
+  (6,2) D=24         r=2 g=1 lambda*=0.548891 logV=85.83  N0=10^42
+  (6,2) D=60         r=2 g=2 lambda*=0.580370 logV=98.77  N0=10^43
+  (6,2) D=120        r=3 g=1 lambda*=0.416336 logV=78.60  N0=10^62
+  (6,4) D=12,D'=2    r=2 g=1 lambda*=0.548977 logV=85.83  N0=10^42
+  (6,4) D=12,D'=6    r=2 g=1 lambda*=0.772844 logV=87.01  N0=10^42
+  (6,4) D=24,D'=2    r=2 g=1 lambda*=0.266890 logV=89.19  N0=10^43
+  (6,4) D=24,D'=6    r=2 g=1 lambda*=0.544125 logV=86.09  N0=10^42
+  (6,4) D=60,D'=2    r=3 g=1 lambda*=0.416476 logV=78.60  N0=10^62
+  (6,4) D=60,D'=6    r=2 g=1 lambda*=0.721194 logV=87.11  N0=10^43
+  (6,4) D=120,D'=2   r=2 g=1 lambda*=0.452420 logV=75.83  N0=10^43
+  (6,4) D=120,D'=6   r=2 g=1 lambda*=0.452574 logV=89.95  N0=10^43
+max d = 62 < 300: True

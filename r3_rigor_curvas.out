@@ -1,0 +1,102 @@
+curvas (calculos) encontradas: 20  modelos distintos: 19  clases de isomorfismo: 17
+D=1: Y^2 = 4*x^3 + 12*x^2 + 8*x + 1
+  a=[0, 12, 0, 32, 16] N=37 min=(0, 0, 1, -1, 0) etiqueta=37a1 tors=1
+  mwrank rango=1 certain=True | PARI ellrank r1=1 r2=1 s=0 #puntos=1 | rango analitico=1 w=-1
+  base=[(-4, -4)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.051111
+  #pts enteros (base saturada)=6 (por defecto)=6 borrador=6  OK=True  [1.6s]
+D=2: Y^2 = 2*x^3 + 6*x^2 + 4*x + 1
+  a=[0, 6, 0, 8, 4] N=88 min=(0, 0, 0, -4, 4) etiqueta=88a1 tors=1
+  mwrank rango=1 certain=True | PARI ellrank r1=1 r2=1 s=0 #puntos=1 | rango analitico=1 w=-1
+  base=[(0, -2)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.040264
+  #pts enteros (base saturada)=7 (por defecto)=7 borrador=7  OK=True  [0.8s]
+D=2: W^2 = 32*x^3 + 40*x^2 - 16*x - 20  (Z=a^2+3a+1)
+  a=[0, 40, 0, -512, -20480] N=1088 min=(0, 1, 0, -65, -161) etiqueta=1088j2 tors=2
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-36, 56), (-32, 64)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.531666
+  #pts enteros (base saturada)=15 (por defecto)=15 borrador=15  OK=True  [0.8s]
+D=6: W^2 = 96*x^3 + 120*x^2 + 48*x + 60  (Z=a^2+3a+1)
+  a=[0, 120, 0, 4608, 552960] N=6336 min=(0, 0, 0, -12, 7760) etiqueta=6336v2 tors=2
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-96, 576), (-84, 648)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.559432
+  #pts enteros (base saturada)=16 (por defecto)=16 borrador=16  OK=True  [0.8s]
+D4=2, D3=1: Z^2 = 2*x^3 + 6*x^2 + 4*x + 1
+  a=[0, 6, 0, 8, 4] N=88 min=(0, 0, 0, -4, 4) etiqueta=88a1 tors=1
+  mwrank rango=1 certain=True | PARI ellrank r1=1 r2=1 s=0 #puntos=1 | rango analitico=1 w=-1
+  base=[(0, -2)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.040264
+  #pts enteros (base saturada)=7 (por defecto)=7 borrador=7  OK=True  [0.4s]
+D4=2, D3=2: Z^2 = x^3 + 3*x^2 + 2*x + 1
+  a=[0, 3, 0, 2, 1] N=92 min=(0, 0, 0, -1, 1) etiqueta=92b1 tors=1
+  mwrank rango=1 certain=True | PARI ellrank r1=1 r2=1 s=0 #puntos=1 | rango analitico=1 w=-1
+  base=[(0, 1)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.049808
+  #pts enteros (base saturada)=6 (por defecto)=6 borrador=6  OK=True  [0.7s]
+D4=6, D3=1: Z^2 = 6*x^3 + 18*x^2 + 12*x + 1
+  a=[0, 18, 0, 72, 36] N=8424 min=(0, 0, 0, -36, 36) etiqueta=8424b1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-6, -6), (-8, 10)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.174800
+  #pts enteros (base saturada)=11 (por defecto)=11 borrador=11  OK=True  [0.8s]
+D4=6, D3=2: Z^2 = 3*x^3 + 9*x^2 + 6*x + 1
+  a=[0, 9, 0, 18, 9] N=324 min=(0, 0, 0, -9, 9) etiqueta=324c1 tors=3
+  mwrank rango=1 certain=True | PARI ellrank r1=1 r2=1 s=0 #puntos=1 | rango analitico=1 w=-1
+  base=[(-6, 3)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.387625
+  #pts enteros (base saturada)=6 (por defecto)=6 borrador=6  OK=True  [0.5s]
+D=12: W^2 = 48*x^3 + 480*x^2 + 1152*x + 144  (V=a^2+5a)
+  a=[0, 480, 0, 55296, 331776] N=36252 min=(0, 0, 0, -84, -79) etiqueta=(no en BD) tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-288, 576), (-192, 576)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.365291
+  #pts enteros (base saturada)=11 (por defecto)=11 borrador=11  OK=True  [0.6s]
+D=24: W^2 = 96*x^3 + 960*x^2 + 2304*x + 576  (V=a^2+5a)
+  a=[0, 960, 0, 221184, 5308416] N=2439 min=(0, 0, 1, -21, 0) etiqueta=2439a1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-576, 2304), (-560, 2624)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.194766
+  #pts enteros (base saturada)=15 (por defecto)=15 borrador=15  OK=True  [0.6s]
+D=60: W^2 = 240*x^3 + 2400*x^2 + 5760*x + 3600  (V=a^2+5a)
+  a=[0, 2400, 0, 1382400, 207360000] N=44100 min=(0, 0, 0, -2100, 30625) etiqueta=(no en BD) tors=2
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(0, -14400), (-1440, 14400)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.391731
+  #pts enteros (base saturada)=22 (por defecto)=22 borrador=22  OK=True  [0.9s]
+D=120: W^2 = 480*x^3 + 4800*x^2 + 11520*x + 14400  (V=a^2+5a)
+  a=[0, 4800, 0, 5529600, 3317760000] N=232425 min=(0, 0, 1, -525, 10156) etiqueta=(no en BD) tors=1
+  mwrank rango=3 certain=True | PARI ellrank r1=3 r2=3 s=0 #puntos=3 | rango analitico=3 w=-1
+  base=[(-3456, 16128), (-3200, 44800), (-2880, 57600)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.572229
+  #pts enteros (base saturada)=31 (por defecto)=31 borrador=31  OK=True  [1.7s]
+D6=12, D4=2: W^2 = 24*x^3 + 240*x^2 + 576*x + 144
+  a=[0, 240, 0, 13824, 82944] N=2439 min=(0, 0, 1, -21, 0) etiqueta=2439a1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-144, 288), (-140, 328)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.194766
+  #pts enteros (base saturada)=14 (por defecto)=14 borrador=14  OK=True  [0.6s]
+D6=12, D4=6: W^2 = 72*x^3 + 720*x^2 + 1728*x + 144
+  a=[0, 720, 0, 124416, 746496] N=709 min=(0, -1, 1, -2, 0) etiqueta=709a1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-288, -864), (-396, 1512)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.258683
+  #pts enteros (base saturada)=14 (por defecto)=14 borrador=14  OK=True  [0.8s]
+D6=24, D4=2: W^2 = 48*x^3 + 480*x^2 + 1152*x + 576
+  a=[0, 480, 0, 55296, 1327104] N=3384 min=(0, 0, 0, -84, 164) etiqueta=3384c1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(0, -1152), (-288, 1152)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.111961
+  #pts enteros (base saturada)=18 (por defecto)=18 borrador=18  OK=True  [1.0s]
+D6=24, D4=6: W^2 = 144*x^3 + 1440*x^2 + 3456*x + 576
+  a=[0, 1440, 0, 497664, 11943936] N=1576 min=(0, 1, 0, -9, -5) etiqueta=1576a1 tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-576, -3456), (-720, 5184)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.185472
+  #pts enteros (base saturada)=15 (por defecto)=15 borrador=15  OK=True  [0.9s]
+D6=60, D4=2: W^2 = 120*x^3 + 1200*x^2 + 2880*x + 3600
+  a=[0, 1200, 0, 345600, 51840000] N=232425 min=(0, 0, 1, -525, 10156) etiqueta=(no en BD) tors=1
+  mwrank rango=3 certain=True | PARI ellrank r1=3 r2=3 s=0 #puntos=3 | rango analitico=3 w=-1
+  base=[(-864, 2016), (-800, 5600), (-720, 7200)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.572229
+  #pts enteros (base saturada)=29 (por defecto)=29 borrador=29  OK=True  [1.5s]
+D6=60, D4=6: W^2 = 360*x^3 + 3600*x^2 + 8640*x + 3600
+  a=[0, 3600, 0, 3110400, 466560000] N=17525 min=(0, 1, 1, -58, 44) etiqueta=(no en BD) tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-2160, 21600), (-1440, 21600)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.368767
+  #pts enteros (base saturada)=12 (por defecto)=12 borrador=12  OK=True  [0.5s]
+D6=120, D4=2: W^2 = 240*x^3 + 2400*x^2 + 5760*x + 14400
+  a=[0, 2400, 0, 1382400, 829440000] N=2838600 min=(0, 0, 0, -2100, 182500) etiqueta=(no en BD) tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(0, 28800), (-1440, 28800)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.550201
+  #pts enteros (base saturada)=11 (por defecto)=11 borrador=11  OK=True  [1.0s]
+D6=120, D4=6: W^2 = 720*x^3 + 7200*x^2 + 17280*x + 14400
+  a=[0, 7200, 0, 12441600, 7464960000] N=26200 min=(0, -1, 0, -233, 1837) etiqueta=(no en BD) tors=1
+  mwrank rango=2 certain=True | PARI ellrank r1=2 r2=2 s=0 #puntos=2 | rango analitico=2 w=1
+  base=[(-4320, 86400), (-2880, 86400)] indice_saturacion(mwrank-gens)=1 indice(gens por defecto)=1 reg=0.261448
+  #pts enteros (base saturada)=15 (por defecto)=15 borrador=15  OK=True  [0.7s]
+TODO OK

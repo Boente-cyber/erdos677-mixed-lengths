@@ -1,0 +1,258 @@
+% ---------------------------------------------------------------------------
+% Initial bound for the elliptic logarithm method (to be inserted in Section 4,
+% replacing the use of the constants c_2, c_5, b of SageMath's integral_points).
+% Script: cota_inicial/cota_inicial_david.py ; output: salida_cota_inicial_david.txt
+% Requires \newtheorem{proposition}[theorem]{Proposition} in the preamble if not present.
+% New bibliography items needed:
+%
+% \bibitem{david} S.~David, Minorations de formes lin\'eaires de logarithmes
+%   elliptiques, M\'em.\ Soc.\ Math.\ France (N.S.) 62 (1995), doi:10.24033/msmf.376.
+% \bibitem{silverman90} J.~H.~Silverman, The difference between the Weil height
+%   and the canonical height on elliptic curves, Math.\ Comp.\ 55 (1990), 723--743.
+% ---------------------------------------------------------------------------
+
+\subsection*{An explicit initial bound}
+
+Fix one of the twenty models
+\(E\colon\eta^2=f(\xi)=\xi^3+a_2\xi^2+a_4\xi+a_6\) with \(a_i\in\mathbb Z\),
+let \(r\) be its rank, \(g\) the exponent of \(E(\mathbb Q)_{\mathrm{tors}}\),
+and let \(P_1,\dots,P_r\) be the basis of \(E(\mathbb Q)\cap E^0(\mathbb R)\)
+used in the reduction. The script \texttt{cota\_inicial\_david.py} checks in
+exact arithmetic that \(P_i\in E^0(\mathbb R)\) (by Sturm sequences), that each
+\(P_i\) is an explicit integer combination of the generators of the appendix
+plus a torsion point, and that the determinant of this combination, times
+\([E(\mathbb Q)_{\mathrm{tors}}:E(\mathbb Q)_{\mathrm{tors}}\cap E^0(\mathbb R)]\),
+equals \([E(\mathbb Q):E(\mathbb Q)\cap E^0(\mathbb R)]\). Hence every
+\(P\in E(\mathbb Q)\cap E^0(\mathbb R)\) can be written
+\(P=\sum_i n_iP_i+T\) with \(T\) a torsion point in \(E^0(\mathbb R)\); put
+\(N=\max_i|n_i|\).
+
+\emph{Heights.} For \(\xi\in\mathbb Q\) let \(h(\xi)\) be its logarithmic
+Weil height, and let \(\hat h(P)=\lim_{n\to\infty}4^{-n}h(\xi(2^nP))\). This is
+the normalisation of SageMath and PARI; it is twice the canonical height
+\(\hat h_{\mathrm S}\) of \cite{silverman90}. By
+\cite[Theorem~1.1, p.~725]{silverman90}, applied to the integral equation of
+\(E\),
+\begin{equation}\label{eq:silv}
+  L_E\le\hat h(P)-h(\xi(P))\le U_E\qquad(P\in E(\overline{\mathbb Q})),
+\end{equation}
+where \(U_E=2\mu(E)+2.14\), \(L_E=-h(j)/12-2\mu(E)-1.946\),
+\(\mu(E)=\frac1{12}h(\Delta)+\frac1{12}h_\infty(j)+\frac12h_\infty(b_2/12)
++\frac12\log2^*\), \(h_\infty(t)=\log\max\{1,|t|\}\), \(b_2=4a_2\), and
+\(2^*=2\) if \(b_2\ne0\), \(2^*=1\) otherwise. (We use Silverman's constant
+\(0.973\) in the lower bound; the correction to \(0.961\) used in
+\texttt{mwrank} and SageMath only improves it.) For \(Q=P_i\) and
+\(Q=P_i+P_j\) the script computes \(2^8Q\) exactly and encloses
+\(\hat h(Q)\) in the interval
+\(4^{-8}[h(\xi(2^8Q))+L_E,\;h(\xi(2^8Q))+U_E]\). This encloses the height
+pairing matrix \(M=(\langle P_i,P_j\rangle)\), normalised so that
+\(\hat h(\sum n_iP_i+T)=n^{\mathsf T}Mn\), in a box of Frobenius radius
+\(\rho<1.3\cdot10^{-3}\). With \(M_0\) the centre of the box, the script finds a
+rational \(\lambda_E\) such that \(M_0-(\lambda_E+\rho)I\) has positive leading
+principal minors (exact rational arithmetic). Then \(M-\lambda_EI\) is positive
+semidefinite, so
+\begin{equation}\label{eq:hlow}
+  \hat h(P)\ge\lambda_E\sum_in_i^2\ge\lambda_EN^2 .
+\end{equation}
+As a check, the matrix computed by SageMath at \(1000\) bits lies in the box,
+\(h(\xi(mP_1))/m^2\) approaches \(\hat h(P_1)\) for \(m=2^s\), and
+\(\hat h(3P_1)=9\hat h(P_1)\) to \(1000\) bits.
+
+\emph{The upper bound.} Put \(X_1=2(|a_2|+|a_4|+|a_6|)+1\). For \(t\ge X_1\)
+we have \(|a_2t^2+a_4t+a_6|\le(|a_2|+|a_4|+|a_6|)t^2\le t^3/2\), so
+\(f(t)\ge t^3/2>0\). In particular every root of \(f\) is smaller than \(X_1\).
+Put \(x=\xi+a_2/3\) and \(y=2\eta\). Then \(y^2=4x^3-g_2x-g_3\) with
+\(g_2=c_4/12\), \(g_3=c_6/216\), and \(dx/y=d\xi/(2\eta)\). Let \(\Lambda\) be
+the period lattice of this model, \(\wp\) its Weierstrass function and
+\(\omega>0\) the generator of \(\Lambda\cap\mathbb R\). The map
+\(u\mapsto(\wp(u),\wp'(u))\) is an isomorphism of groups
+\(\mathbb R/\omega\mathbb Z\to E^0(\mathbb R)\). For \(P\in E^0(\mathbb R)\)
+let \(u(P)\in(-\omega/2,\omega/2]\) be the corresponding representative. Since
+\(\wp\) decreases from \(+\infty\) to the largest root on \((0,\omega/2]\),
+\[
+  |u(P)|=\int_{x(P)}^{\infty}\frac{dx}{\sqrt{4x^3-g_2x-g_3}}
+        =\int_{\xi(P)}^{\infty}\frac{dt}{2\sqrt{f(t)}} .
+\]
+If \(\xi(P)>X_1\), then \(|u(P)|\le\int_{\xi(P)}^\infty dt/\sqrt{2t^3}
+=\sqrt2\,\xi(P)^{-1/2}\).
+
+Now let \(P=\sum n_iP_i+T\) be an integral point in \(E^0(\mathbb R)\) and put
+\(u_i=u(P_i)\). Since \(gT=0\),
+\begin{equation}\label{eq:linform}
+  g\,u(P)=\sum_{i=1}^r gn_i\,u_i+m_0\,\omega
+\end{equation}
+for some \(m_0\in\mathbb Z\), and \(|m_0|\le g(rN+1)/2\) because
+\(|u(P)|,|u_i|\le\omega/2\). Moreover \(gu(P)\ne0\), since
+\(0<|u(P)|\le\omega/2\).
+
+\emph{Small points.} If \(\xi(P)\le X_1\), then \(|\xi(P)|\le X_1\) because
+\(\xi(P)\) is at least the largest root of \(f\), and that root is at least
+\(-(1+\max_i|a_i|)\ge-X_1\). Hence \(h(\xi(P))\le\log X_1\), and
+\eqref{eq:silv} and \eqref{eq:hlow} give
+\(\lambda_EN^2\le\log X_1+U_E\). This yields the value \(N_{\mathrm{small}}\)
+of Table~\ref{tab:N0}.
+
+\emph{Large points.} If \(\xi(P)>X_1\), then \(\xi(P)\) is a positive
+integer and \(h(\xi(P))=\log\xi(P)\). By \eqref{eq:silv} and
+\eqref{eq:hlow}, \(\log\xi(P)\ge\lambda_EN^2-U_E\), so
+\begin{equation}\label{eq:upper}
+  \log|g\,u(P)|\le\log(\sqrt2\,g)-\tfrac12\log\xi(P)
+  \le\log(\sqrt2\,g)+\tfrac12U_E-\tfrac12\lambda_EN^2 .
+\end{equation}
+
+\emph{David's theorem.} We use David's lower bound
+\cite[Th\'eor\`eme~2.1]{david} in the form stated by Julsgaard
+\cite{julsgaard}, which we copy. Let \(h(\cdot)\) be the absolute logarithmic
+Weil height on projective space, and for a point \(\gamma\) on
+\(y^2=4x^3-g_2x-g_3\) let
+\(\hat h_{\mathrm D}(\gamma)=\lim_{n\to\infty}n^{-2}h(1:x(n\gamma):y(n\gamma))\).
+
+\begin{theorem}[{David \cite[Th\'eor\`eme~2.1]{david}}]\label{thm:david}
+Let \(K\subset\mathbb C\) be a number field of degree \(D\). For
+\(1\le i\le k\) let \(\mathcal E_i\colon y^2=4x^3-g_{2,i}x-g_{3,i}\) be
+elliptic curves over \(K\) with Weierstrass functions \(\wp_i\) and
+\(j\)-invariants \(j_i\). Choose period bases \((\omega_{1,i},\omega_{2,i})\)
+with \(\tau_i=\omega_{2,i}/\omega_{1,i}\) in the standard fundamental domain,
+and put \(h=\max_i\{1,h(1:g_{2,i}:g_{3,i}),h(j_i)\}\). Let
+\(u_1,\dots,u_k\in\mathbb C\) be such that
+\(\gamma_i=(1:\wp_i(u_i):\wp_i'(u_i))\in\mathcal E_i(K)\), or \(u_i\) is a
+pole of \(\wp_i\) and \(\gamma_i=(0:0:1)\). Let
+\(\mathcal L(z)=\beta_0z_0+\dots+\beta_kz_k\) have coefficients in \(K\), and
+put \(v=(1,u_1,\dots,u_k)\). Suppose that \(B,E,V_1,\dots,V_k\) are real
+numbers with
+\begin{align*}
+  &D\log B\ge\log V_1,\qquad V_1\ge\dots\ge V_k, &&(1)\\
+  &\log B\ge\max\{eh,\,h(\beta_i):0\le i\le k\}, &&(2)\\
+  &\log V_i\ge\max\Bigl\{\hat h_{\mathrm D}(\gamma_i),\,h,\,
+     \frac{3\pi|u_i|^2}{|\omega_{1,i}|^2D\,\operatorname{Im}\tau_i}\Bigr\}, &&(3)\\
+  &e\le E\le\min_{1\le i\le k}
+     \frac{e\,(D\log V_i)^{1/2}|\omega_{1,i}|\sqrt{\operatorname{Im}\tau_i}}
+     {\sqrt{3\pi}\,|u_i|}. &&(4)
+\end{align*}
+If \(\mathcal L(v)\ne0\), then
+\[
+  \log|\mathcal L(v)|>-C_kD^{2k+2}\bigl(\log B+\log(DE)\bigr)
+  (\log E)^{-2k-1}\bigl(\log\log B+h+\log(DE)\bigr)^{k+1}
+  \prod_{i=1}^k\log V_i ,
+\]
+where \(C_k=2.9\cdot10^{6k+6}\cdot4^{2k^2}(k+1)^{2k^2+9k+12.3}\).
+\end{theorem}
+
+\begin{proposition}\label{prop:N0}
+For each of the twenty models, every integral point
+\(P=\sum_in_iP_i+T\in E^0(\mathbb R)\) satisfies \(N<10^{d_E}\), with
+\(d_E\) as in Table~\ref{tab:N0}. In particular \(N<10^{62}\) in all cases.
+\end{proposition}
+
+\begin{proof}
+If \(\xi(P)\le X_1\), then \(N\le N_{\mathrm{small}}<10^{d_E}\). Assume
+\(\xi(P)>X_1\) and \(N\ge1\). We apply Theorem~\ref{thm:david} with
+\(K=\mathbb Q\), \(D=1\), \(k=r+1\), all \(\mathcal E_i\) equal to
+\(y^2=4x^3-g_2x-g_3\), the logarithms \(u_1,\dots,u_r\) of the basis and
+\(u_{r+1}=\omega\), and \(\beta_0=0\),
+\((\beta_1,\dots,\beta_{r+1})=(gn_1,\dots,gn_r,m_0)\). Then
+\(\gamma_i=(1:x(P_i):y(P_i))\) for \(i\le r\), \(\gamma_{r+1}=(0:0:1)\), and
+\(\mathcal L(v)=gu(P)\ne0\) by~\eqref{eq:linform}.
+
+\emph{The height \(h\).} The script computes \(h(1:g_2:g_3)\) and \(h(j)\)
+exactly (Table~\ref{tab:N0}).
+
+\emph{Canonical heights.} Let \(\gamma\) be an affine point and let \(F\) be a
+number field containing its coordinates. At every place \(v\) of \(F\) we have
+\(|y|_v^2\le c_v\max\{1,|x|_v\}^3\) with \(c_v=\max\{|4|_v,|g_2|_v,|g_3|_v\}\)
+if \(v\) is finite and \(c_v=4+|g_2|_v+|g_3|_v\) if \(v\) is infinite. Hence
+\(h(1:x:y)\le\frac32h(x)+c\) with \(c\) independent of \(\gamma\). Also
+\(|h(x)-h(\xi)|\) is bounded, since \(x=\xi+a_2/3\). Applying this to
+\(n\gamma\) and letting \(n\to\infty\) gives
+\(\hat h_{\mathrm D}(\gamma)\le\frac32\hat h(\gamma)\). Hence
+\(\hat h_{\mathrm D}(\gamma_i)\le\frac32M_{ii}\) for \(i\le r\), and
+\(\hat h_{\mathrm D}(\gamma_{r+1})=0\).
+
+\emph{Periods.} Since \(\Lambda=\overline\Lambda\) and
+\(\Lambda\not\subset i\mathbb R\), some \(\omega_{j}\) of the reduced basis
+\((\omega_1,\omega_2)\) has \(\Re\omega_j\neq0\). Then
+\(\omega_j+\overline{\omega_j}\) is a nonzero real period, so
+\(\omega\le2|\omega_j|\le2|\tau||\omega_1|\). Write \(j(\tau)=q^{-1}+\sum_{m\ge0}c(m)q^m\)
+with \(q=e^{2\pi i\tau}\). Here \(c(m)\ge0\), because \(j=E_4^3\cdot\Delta^{-1}\)
+and both \(E_4=1+240\sum\sigma_3(m)q^m\) and
+\(\Delta^{-1}=q^{-1}\prod(1-q^m)^{-24}\) have nonnegative coefficients. Since
+\(|q|\le q_0=e^{-\pi\sqrt3}\) on the fundamental domain,
+\(|q|^{-1}\le|j|+c_0\) with \(c_0=j(i\sqrt3/2)-q_0^{-1}<2079\). The script
+evaluates \(c_0\) from the two products with explicit tail bounds. So
+\(\sqrt3/2\le\operatorname{Im}\tau\le Y:=\log(|j|+c_0)/(2\pi)\) and
+\(|\tau|^2\le\frac14+Y^2\). Since \(|u_i|\le\omega\) for all \(i\le r+1\),
+\[
+  \frac{3\pi|u_i|^2}{|\omega_1|^2\operatorname{Im}\tau}\le
+  \frac{3\pi\cdot4|\tau|^2}{\operatorname{Im}\tau}\le
+  \frac{12\pi(\frac14+Y^2)}{\sqrt3/2}=:\Theta_E .
+\]
+
+\emph{Choice of parameters.} Take
+\(\log V_1=\dots=\log V_{r+1}=\log V:=\max\{\Theta_E,\,h,\,
+\frac32\max_iM_{ii}\}\), with the upper bounds of the script (in all
+twenty cases the maximum is \(\Theta_E\)). Take \(E=e\) and
+\(\log B=L_0+\log N\) with
+\(L_0=\max\{eh,\log V\}+\log(2gr)\). Then (3) holds. Condition (1) holds since
+\(\log B\ge\log V\). Condition (2) holds since \(\log B\ge eh\) and
+\(h(\beta_i)\le\log\max\{gN,\,g(rN+1)/2\}\le\log(2grN)\). With \(D=1\),
+condition (3) implies that every term of the minimum in (4) is at least \(e\),
+so (4) holds with \(E=e\). Thus \(\log E=\log(DE)=1\), and the theorem gives
+\[
+  \log|g\,u(P)|>-C_{r+1}(\log B+1)(\log\log B+h+1)^{r+2}(\log V)^{r+1}.
+\]
+
+\emph{Conclusion.} Comparing with \eqref{eq:upper} and putting
+\(t=\log N\ge0\), we get \(\lambda_Ee^{2t}<G(t)\), where
+\[
+  G(t)=U_E+2\log(\sqrt2g)+2C_{r+1}(L_0+t+1)\bigl(\log(L_0+t)+h+1\bigr)^{r+2}(\log V)^{r+1}.
+\]
+Write \(G=G_0+\Phi\) with \(G_0=U_E+2\log(\sqrt2 g)>0\). Then
+\(\Phi'/\Phi\le(r+3)/(L_0+t)<2\), because \(L_0>(r+3)/2\). So \(G(t)e^{-2t}\)
+is decreasing. The script checks in interval arithmetic that
+\(\lambda_E10^{2d_E}>G(d_E\log10)\). Hence \(\lambda_Ee^{2t}>G(t)\) for all
+\(t\ge d_E\log10\), and therefore \(N<10^{d_E}\).
+\end{proof}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llccccccccc}
+\toprule
+$(k,l)$ & $D,D'$ & $r$ & $g$ & $\lambda_E\ge$ & $U_E\le$ & $h\le$ & $Y\le$ & $\log V\le$ & $N_{\mathrm{small}}$ & $d_E$\\
+\midrule
+(3,2) & 1 & 1 & 1 & 0.2022 & 7.55 & 11.62 & 1.36 & 91.2 & 7 & 27\\
+(3,2) & 2 & 1 & 1 & 0.0397 & 6.16 & 10.23 & 1.35 & 89.3 & 15 & 27\\
+(4,2) & 2 & 2 & 2 & 0.4222 & 10.84 & 13.78 & 1.37 & 92.1 & 7 & 42\\
+(4,2) & 6 & 2 & 2 & 0.5907 & 11.91 & 14.51 & 1.22 & 75.3 & 6 & 42\\
+(4,3) & 2, 1 & 1 & 1 & 0.0397 & 6.16 & 10.23 & 1.35 & 89.3 & 15 & 27\\
+(4,3) & 2, 2 & 1 & 1 & 0.0492 & 4.77 & 8.85 & 1.24 & 77.6 & 12 & 27\\
+(4,3) & 6, 1 & 2 & 1 & 0.4186 & 8.36 & 10.23 & 1.33 & 87.7 & 5 & 42\\
+(4,3) & 6, 2 & 1 & 3 & 1.5348 & 6.97 & 8.85 & 1.45 & 102.3 & 2 & 26\\
+(6,2) & 12 & 2 & 1 & 0.8106 & 14.84 & 15.55 & 1.32 & 86.5 & 5 & 42\\
+(6,2) & 24 & 2 & 1 & 0.5488 & 16.22 & 14.16 & 1.32 & 85.9 & 7 & 42\\
+(6,2) & 60 & 2 & 2 & 0.5803 & 18.06 & 20.04 & 1.43 & 98.8 & 8 & 43\\
+(6,2) & 120 & 3 & 1 & 0.4163 & 19.44 & 23.09 & 1.25 & 78.7 & 10 & 62\\
+(6,4) & 12, 2 & 2 & 1 & 0.5489 & 13.45 & 14.16 & 1.32 & 85.9 & 6 & 42\\
+(6,4) & 12, 6 & 2 & 1 & 0.7728 & 15.65 & 15.59 & 1.33 & 87.1 & 6 & 42\\
+(6,4) & 24, 2 & 2 & 1 & 0.2668 & 14.84 & 14.81 & 1.35 & 89.2 & 10 & 43\\
+(6,4) & 24, 6 & 2 & 1 & 0.5441 & 17.03 & 16.96 & 1.32 & 86.1 & 7 & 42\\
+(6,4) & 60, 2 & 3 & 1 & 0.4164 & 16.67 & 18.93 & 1.25 & 78.7 & 9 & 62\\
+(6,4) & 60, 6 & 2 & 1 & 0.7211 & 18.87 & 20.45 & 1.33 & 87.2 & 7 & 43\\
+(6,4) & 120, 2 & 2 & 1 & 0.4524 & 18.06 & 21.82 & 1.23 & 75.9 & 9 & 43\\
+(6,4) & 120, 6 & 2 & 1 & 0.4525 & 20.25 & 23.77 & 1.35 & 90.0 & 9 & 43\\
+\bottomrule
+\end{tabular}
+\caption{Data of Proposition~\ref{prop:N0}. Here $\lambda_E$ is the certified
+lower bound for the smallest eigenvalue of the height pairing matrix (in the
+normalisation $\hat h\approx h(\xi)$), $U_E$ is Silverman's upper bound
+for $\hat h-h(\xi)$, $h$ and $Y\ge\operatorname{Im}\tau$ are as in Theorem~\ref{thm:david},
+and $N<10^{d_E}$. Lower bounds are rounded down and upper bounds up.}
+\label{tab:N0}
+\end{table}
+
+% Suggested replacement for the end of the paragraph "Integral points" and the
+% paragraph "Since the initial bound ..." in Section 4:
+%
+% ... Then Proposition~\ref{prop:N0}, which uses only Silverman's height bound
+% \cite{silverman90} and David's theorem \cite{david}, gives $N<10^{62}$.
+% Starting the corrected reduction from $N\le10^{300}$ (with $20000$-bit
+% arithmetic) gives final bounds $H$ between $3$ and $22$ ...

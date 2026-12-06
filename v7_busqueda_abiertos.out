@@ -1,0 +1,21 @@
+(no disjunta) M(0,5)=M(1,4)=60
+(no disjunta) M(0,5)=M(2,3)=60
+(no disjunta) M(0,5)=M(2,4)=60
+(no disjunta) M(0,5)=M(3,3)=60
+(no disjunta) M(0,6)=M(2,3)=60
+(no disjunta) M(0,6)=M(3,3)=60
+(no disjunta) M(1,5)=M(1,4)=60
+(no disjunta) M(1,5)=M(2,3)=60
+(no disjunta) M(1,5)=M(2,4)=60
+(no disjunta) M(1,5)=M(3,3)=60
+(no disjunta) M(11,5)=M(12,4)=21840
+(no disjunta) M(2,5)=M(3,4)=420
+(no disjunta) M(3,5)=M(4,4)=840
+(no disjunta) M(4,5)=M(6,4)=2520
+(no disjunta) M(5,5)=M(6,4)=2520
+(no disjunta) M(7,5)=M(7,4)=3960
+SOL M(2,5)=M(19,2)=420
+fin (5,2) n<=3000000 hits=1
+fin (5,3) n<=3000000 hits=4
+fin (5,4) n<=3000000 hits=10
+fin (6,3) n<=2500000 hits=2
